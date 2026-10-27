@@ -1,6 +1,6 @@
 # FAQ
 
-*[Versión en español](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/FAQ-ES) · [Roadmap](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Roadmap) · [Guide by views](https://ghillermo.github.io/CIRCUIT-HACKS-RC/guide.html) · [Changelog](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/blob/main/docs/CHANGELOG.md#changelog)*
+*[Versión en español](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/FAQ-ES) · [Home](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Home) · [Roadmap](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Roadmap) · [Guide by views](https://ghillermo.github.io/CIRCUIT-HACKS-RC/guide.html) · [Changelog](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/blob/main/docs/CHANGELOG.md#changelog)*
 
 Current versions (2026-10-27): **RC2.10**, **RC2.10S** and **Beta 3.35**.
 
@@ -48,7 +48,7 @@ The mod refused to write to the card. Either the pack is the one in the **intern
 Yes. The mod's own saving features (patches, samples, copies) do not write to the internal memory, so keep your important work on an SD card. With the versions that do not end in "S", do not keep important projects in the internal memory.
 
 **11. Do projects and packs made with the mod still work on the stock firmware?**
-Yes. The mod keeps its own data in bytes the stock firmware does not use, and the stock firmware ignores them.
+Yes. The mod keeps its own data in parts of the files the stock firmware does not use, and the stock firmware ignores them.
 
 **12. Can I still use Novation Components?**
 Yes, as usual. Components does not know about the mod's own-synth patches (MIDI 1 / 2), which live inside the pack's patch files; [`tools/patchtool.py`](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/blob/main/tools/patchtool.py) lists and copies them on a computer. Back up the card before syncing packs.

@@ -1,6 +1,6 @@
 # Preguntas frecuentes
 
-*[English version](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/FAQ) · [Hoja de ruta](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Roadmap-ES) · [Guía por vistas](https://ghillermo.github.io/CIRCUIT-HACKS-RC/guia.html) · [Cambios](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/blob/main/docs/CHANGELOG.md)*
+*[English version](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/FAQ) · [Inicio](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Home#en-español) · [Hoja de ruta](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Roadmap-ES) · [Guía por vistas](https://ghillermo.github.io/CIRCUIT-HACKS-RC/guia.html) · [Cambios](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/blob/main/docs/CHANGELOG.md)*
 
 Versiones actuales (2026-10-27): **RC2.10**, **RC2.10S** y **Beta 3.35**.
 
@@ -48,7 +48,7 @@ El mod no ha querido escribir en la tarjeta. O el pack es el de la **memoria int
 Sí. Las funciones del mod que guardan cosas propias (patches, samples, copias) no escriben en la memoria interna, así que guarda tu trabajo importante en una tarjeta. Con las versiones que no acaban en «S», no guardes proyectos importantes en la memoria interna.
 
 **11. ¿Los proyectos y packs hechos con el mod funcionan en el firmware original?**
-Sí. El mod guarda lo suyo en bytes que el original no usa, y el original no los lee.
+Sí. El mod guarda lo suyo en partes de los ficheros que el original no usa, y el original no las lee.
 
 **12. ¿Puedo seguir usando Novation Components?**
 Sí, como siempre. Components no conoce los patches del sinte propio (MIDI 1 / 2), que van dentro de los ficheros de patches del pack; [`tools/patchtool.py`](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/blob/main/tools/patchtool.py) los lista y los copia en el ordenador. Haz una copia de la tarjeta antes de sincronizar packs.
