@@ -2,7 +2,7 @@
 
 *[Versión en español](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/FAQ-ES) · [Home](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Home) · [Roadmap](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Roadmap) · [Guide by views](https://ghillermo.github.io/CIRCUIT-HACKS-RC/guide.html) · [Changelog](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/blob/main/docs/CHANGELOG.md#changelog)*
 
-Current versions (2026-10-27): **RC2.10**, **RC2.10S** and **Beta 3.35**.
+Current versions (2026-10-27): **RC2.10**, **RC2.10S**, **Beta 3.36** and **Beta 3.36S**.
 
 ## Installing
 
@@ -15,7 +15,7 @@ Novation's bootloader is never touched, so you can always send the official firm
 **3. RC, RC "S" or Beta: which one should I install?**
 - **RC** (release candidate, now RC2.10): the features that have been tested together.
 - **RC S** (RC2.10S): the same, but the mod never writes files of its own to the SD card (no saving of own patches, samples or copies between packs). The safest choice.
-- **Beta** (now Beta 3.35): RC + the newest features. Every fix goes to both the RC and the Beta; new features go to the Beta first.
+- **Beta** (now Beta 3.36; **Beta 3.36S** = the same without the mod's own writes to the SD card): RC + the newest features. Every fix goes to both the RC and the Beta; new features go to the Beta first.
 
 **4. Does it work on the original Circuit or the Circuit Rhythm?**
 No: CIRCUIT-HACKS is for the **Circuit Tracks** (firmware 1.2.1, build 4486) only. For the **Circuit Rhythm** there is a separate project, [Circuit Remix](https://github.com/Ghillermo/CIRCUIT-REMIX), which ports these features and adds its own.
