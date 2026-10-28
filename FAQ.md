@@ -98,5 +98,8 @@ Use [Discussions](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/discussions) or 
 **25. Is this affiliated with Novation?**
 No. It is an independent project. The firmware it patches is Novation's and is proprietary: the installer only installs on a Circuit Tracks.
 
-**26. How can I support the project?**
+**26. Is this a decompilation?**
+No. A decompilation rebuilds a program's source code from its binary; this project does not do that and publishes no source code of Novation's. The new features are original code written for this project, with its own assemblers for the ARM processor and the DSP. They go into free space in the firmware image and connect to the stock firmware through a few small hooks (short jumps at chosen places). **Novation's code is never exposed, revealed or shared:** the repository, the installer and the documentation contain no firmware image, no copy of its code and no decompiled or disassembled listing of it. The documentation only says where the patches connect and what the device does there. The installer patches the official firmware that you download from Novation yourself, in your browser, and the patched firmware goes only to your Circuit Tracks.
+
+**27. How can I support the project?**
 [PayPal](https://PayPal.me/ghillermo), bug reports with clear steps, and testing the betas.
