@@ -46,6 +46,14 @@ Shift, Clear, Duplicate, Save y Octave ganan funciones según la vista; aquí, l
 - Los colores animados (que pulsan) no se usan para estados fijos.
 - **LFO a tempo** *(desde RC4)*: los knobs de **velocidad de LFO** (K7 de la página VCA-VCF del motor de MIDI 1 / 2, Shift + K4 de la matriz, Shift + K7 de los drums, K1 del Auto-Filter y del Phaser en Master FX) son **bipolares**: al centro, el LED tenue; **a la derecha, LFO libre** (más rápido cuanto más a la derecha); **a la izquierda, a tempo**, del centro hacia fuera 1/16T, 1/16, 1/8T, 1/8, 1/4T, 1/4, 1/2T, 1/2, 1 compás T, 1 compás, 2T, 2, 4T, 4, 8T y 8 compases (4 clics cada una), con cada ciclo empezando en el **primer tiempo del compás** (se recoloca en cada tick del secuenciador; parado sigue al tempo). En la matriz, cada forma de Shift + K4 es un tramo con su propio centro. Lo guardado antes con otra velocidad puede sonar distinto.
 
+<img src="img/anim-cuenta-atras-es.svg" width="640" alt="Paso a paso: Grabar con la cuenta atrás (desde RC2)">
+
+*[Paso a paso: Grabar con la cuenta atrás (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#grabar-con-la-cuenta-atrás-desde-rc2)*
+
+<img src="img/anim-cuantizar-es.svg" width="640" alt="Paso a paso: Cuantizar un patrón (desde RC2)">
+
+*[Paso a paso: Cuantizar un patrón (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#cuantizar-un-patrón-desde-rc2)*
+
 ## Tocar y grabar
 
 ### Vista de pista de Synth 1 / 2 (Note, Velocity, Gate)
@@ -75,9 +83,9 @@ Shift, Clear, Duplicate, Save y Octave ganan funciones según la vista; aquí, l
 
 → [Todo el detalle en la guía](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#micropasos)
 
-<img src="img/panel-micro-es.svg" width="640" alt="Micro Step: micropasos y Tie; pad 31 longitud fija, pad 32 gate por pulsación.">
+<img src="img/view-micropasos-es.svg" width="640" alt="Vista Micro Step (pistas de notas)">
 
-*Micro Step: micropasos y Tie; pad 31 longitud fija, pad 32 gate por pulsación.*
+*Vista Micro Step (Gate dos veces, pistas de notas): pads 1-16 = los pasos (el elegido brillante), 17-22 = sus 6 micropasos, 24 = Tie, 25-30 = las notas del paso (como en el original); pad 31 = longitud fija (azul = encendida; con los dos apagados abre un selector, pads 17-32 = 1-16 pasos), pad 32 = gate por pulsación (verde = encendido: lo que mantienes los pads es el gate de la nota). Desde RC2; con uno encendido, pulsarlo otra vez lo apaga, pulsar el otro los cambia.*
 
 ### Vista Pattern Settings
 
@@ -90,10 +98,33 @@ Shift, Clear, Duplicate, Save y Octave ganan funciones según la vista; aquí, l
 
 → [Todo el detalle en la guía](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#pattern-settings)
 
-<img src="img/panel-ps-es.svg" width="640" alt="Pattern Settings: pads 1-16 primer y último paso, 17-24 sync rate, 25 modo 2, 26 Nudge, 27 / 28 órdenes, 29-32 dirección.">
+<img src="img/view-pattern-settings-1-es.svg" width="640" alt="Vista Pattern Settings: Pattern Settings">
 
-*Pattern Settings: pads 1-16 primer y último paso, 17-24 sync rate, 25 modo 2, 26 Nudge, 27 / 28 órdenes, 29-32 dirección.*
+*Pattern Settings (MIDI 1): pads 1-16 = primer / último paso, 17-24 = sync rate, 29-32 = dirección (como en el original); pad 25 = la vista de probabilidad en modo 2 (dinámicas y random-mutate; Clear + 25 las borra), 26 = Nudge (azul: el contenido del tramo elegido un paso atrás, Shift + 26 un paso adelante), 27 / 28 = orden fractal / deconstruido (excluyentes con 29-32; se guardan con el patrón).*
 
-<img src="img/panel-mutate-es.svg" width="640" alt="Random-mutate (modo 2) con un paso elegido: el pad 22, las dinámicas (pad 26) y los micropasos (pad 32) encendidos.">
+<img src="img/view-pattern-settings-2-es.svg" width="640" alt="Vista Pattern Settings: Arpegiador">
 
-*Random-mutate (modo 2) con un paso elegido: el pad 22, las dinámicas (pad 26) y los micropasos (pad 32) encendidos.*
+*Con Shift pulsado (desde RC2): Shift + pad 25 = el arpegiador del patrón sí / no (verde), Shift + 27-32 = el orden del arpegio (fractal, deconstruido, arriba, abajo, ping-pong, aleatorio), Shift + 17-24 = su resolución (lo elegido en verde). Desde RC4, con el arpegiador encendido, Shift + pads 1-16 = sus modificadores: octavas (arena), cuándo cambia la octava (azul cielo), groove (ámbar), reinicio (rosa), la opción elegida brillante. Shift + pad 26 = Nudge un paso adelante.*
+
+### Vista de probabilidad (pistas de notas y drums)
+
+*Cómo se llega:* **Pattern Settings dos veces** o **Shift + Pattern Settings** (modo 1), o el **pad 25** de Pattern Settings (modo 2). Mantén un paso con notas y toca un pad de las filas 3-4.
+
+- **Probabilidad (de stock)** — que un paso suene solo a veces.
+- **Frecuencia** *(desde RC2)* — que un paso suene una de cada n vueltas: variaciones que vuelven cada 2, 4 u 8 vueltas.
+- **Dinámicas** *(desde RC2)* — pequeñas variaciones de velocity y de posición: un patrón más humano.
+- **Random-mutate** *(desde RC2)* — notas que saltan de octava o a otra nota de la escala; en los drums, a otro sample.
+
+→ [Todo el detalle en la guía](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#probabilidad)
+
+<img src="img/view-probabilidad-1-es.svg" width="640" alt="Vista de probabilidad (pistas de notas y drums): Probabilidad">
+
+*Vista de probabilidad, modo 1 (Pattern Settings dos veces): mantén un paso (pads 1-16) y toca la fila 3 = su probabilidad (como en el original) o la fila 4 = su frecuencia (desde RC2, amarillo): el paso suena en la última de cada n vueltas (1-8), aquí 1 de 4. En los drums igual.*
+
+<img src="img/view-probabilidad-2-es.svg" width="640" alt="Vista de probabilidad (pistas de notas y drums): Modo 2 (RC)">
+
+*Modo 2 en las RC (pad 25 de Pattern Settings): fila 3 = dinámicas (desde RC2, verde: cambios al azar de micropasos y velocity en 8 niveles), fila 4 = random-mutate (desde RC2, melocotón: la probabilidad de que las notas del paso salten una octava o a otra nota de la escala). Con Record y esta vista en pantalla, lo que suena se escribe en el patrón. En los drums, los pads 25-28 de la fila 4 mutan el sample.*
+
+<img src="img/view-probabilidad-3-es.svg" width="640" alt="Vista de probabilidad (pistas de notas y drums): Modo 2 (Beta) (solo Beta 5.56)">
+
+*Solo Beta 5.56, modo 2: una sola botonera por paso — 17 sin cambio de nota (blanco), 18-20 otra nota de la escala (×1, ×2, ×4; melocotón), 21 / 22 una octava arriba (baja / alta; arena), 23 / 24 una octava arriba o abajo (arena), 25 sin dinámicas (blanco), 26 ghost, 27 accent staccato, 28 longitud (verde), 32 micropasos (verde azulado). Octave ▼ / ▲ = el factor de la pista (×0, ×1, ×2, ×4, ×8), que multiplica todas las probabilidades. En los drums: otro sample en lugar de otra nota.*

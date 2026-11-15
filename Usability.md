@@ -46,6 +46,14 @@ Shift, Clear, Duplicate, Save and Octave gain functions depending on the view; h
 - Animated (pulsing) colours are never used for steady states.
 - **LFO synced to the tempo** *(since RC4)*: the **LFO rate** knobs (K7 of the VCA-VCF page of the MIDI 1 / 2 engine, Shift + K4 of the matrix, Shift + K7 of the drums, K1 of the Auto-Filter and of the Phaser in Master FX) are **bipolar**: at the centre the LED is dim; **to the right, a free LFO** (faster further right); **to the left, synced to the tempo**, from the centre outwards 1/16T, 1/16, 1/8T, 1/8, 1/4T, 1/4, 1/2T, 1/2, 1 bar T, 1 bar, 2T, 2, 4T, 4, 8T and 8 bars (4 clicks each), each cycle starting on the **bar's first beat** (it is put back in place on every sequencer tick; stopped, it keeps the tempo). In the matrix, each shape of Shift + K4 is a stretch with its own centre. What was saved before with another rate may sound different.
 
+<img src="img/anim-cuenta-atras-en.svg" width="640" alt="Step by step: Record with the count-in (since RC2)">
+
+*[Step by step: Record with the count-in (since RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step#record-with-the-count-in-since-rc2)*
+
+<img src="img/anim-cuantizar-en.svg" width="640" alt="Step by step: Quantize a pattern (since RC2)">
+
+*[Step by step: Quantize a pattern (since RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step#quantize-a-pattern-since-rc2)*
+
 ## Playing and recording
 
 ### Synth 1 / 2 track view (Note, Velocity, Gate)
@@ -75,9 +83,9 @@ Shift, Clear, Duplicate, Save and Octave gain functions depending on the view; h
 
 → [Full details in the guide](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#micropasos)
 
-<img src="img/panel-micro-en.svg" width="640" alt="Micro Step: micro steps and Tie; pad 31 fixed length, pad 32 gate by press.">
+<img src="img/view-micropasos-en.svg" width="640" alt="Micro Step view (note tracks)">
 
-*Micro Step: micro steps and Tie; pad 31 fixed length, pad 32 gate by press.*
+*Micro Step view (Gate twice, note tracks): pads 1-16 = the steps (the chosen one bright), 17-22 = its 6 micro steps, 24 = Tie, 25-30 = the step's notes (as on the original); pad 31 = fixed length (blue = on; with both off it opens a selector, pads 17-32 = 1-16 steps), pad 32 = gate by holding (green = on: how long you hold the pads is the note's gate). Since RC2; with one on, pressing it again turns it off, pressing the other swaps them.*
 
 ### Pattern Settings view
 
@@ -90,10 +98,33 @@ Shift, Clear, Duplicate, Save and Octave gain functions depending on the view; h
 
 → [Full details in the guide](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#pattern-settings)
 
-<img src="img/panel-ps-en.svg" width="640" alt="Pattern Settings: pads 1-16 first and last step, 17-24 sync rate, 25 mode 2, 26 Nudge, 27 / 28 orders, 29-32 direction.">
+<img src="img/view-pattern-settings-1-en.svg" width="640" alt="Pattern Settings view: Pattern Settings">
 
-*Pattern Settings: pads 1-16 first and last step, 17-24 sync rate, 25 mode 2, 26 Nudge, 27 / 28 orders, 29-32 direction.*
+*Pattern Settings (MIDI 1): pads 1-16 = first / last step, 17-24 = sync rate, 29-32 = direction (as on the original); pad 25 = the probability view in mode 2 (dynamics and random-mutate; Clear + 25 clears them), 26 = Nudge (blue: the selected range's content a step back, Shift + 26 a step forward), 27 / 28 = fractal / deconstructed order (exclusive with 29-32; saved with the pattern).*
 
-<img src="img/panel-mutate-en.svg" width="640" alt="Random-mutate (mode 2) with a step chosen: pad 22, the dynamics (pad 26) and the micro steps (pad 32) on.">
+<img src="img/view-pattern-settings-2-en.svg" width="640" alt="Pattern Settings view: Arpeggiator">
 
-*Random-mutate (mode 2) with a step chosen: pad 22, the dynamics (pad 26) and the micro steps (pad 32) on.*
+*With Shift held (since RC2): Shift + pad 25 = the pattern's arpeggiator on / off (green), Shift + 27-32 = the arpeggio's order (fractal, deconstructed, up, down, ping-pong, random), Shift + 17-24 = its resolution (the chosen ones green). Since RC4, with the arpeggiator on, Shift + pads 1-16 = its modifiers: octaves (sand), when the octave moves (sky blue), groove (amber), reset (pink), the chosen option bright. Shift + pad 26 = Nudge one step forward.*
+
+### Probability view (note tracks and drums)
+
+*How to get there:* **Pattern Settings twice** or **Shift + Pattern Settings** (mode 1), or **pad 25** of Pattern Settings (mode 2). Hold a step with notes and touch a pad of rows 3-4.
+
+- **Probability (stock)** — a step that only plays sometimes.
+- **Frequency** *(since RC2)* — a step that plays once every n passes: variations that come back every 2, 4 or 8 passes.
+- **Dynamics** *(since RC2)* — small changes of velocity and position: a more human pattern.
+- **Random-mutate** *(since RC2)* — notes that jump an octave or to another note of the scale; on the drums, to another sample.
+
+→ [Full details in the guide](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#probabilidad)
+
+<img src="img/view-probabilidad-1-en.svg" width="640" alt="Probability view (note tracks and drums): Probability">
+
+*Probability view, mode 1 (Pattern Settings twice): hold a step (pads 1-16) and touch row 3 = its probability (as on the original) or row 4 = its frequency (since RC2, yellow): the step plays on the last of every n passes (1-8), here 1 of 4. On the drums the same.*
+
+<img src="img/view-probabilidad-2-en.svg" width="640" alt="Probability view (note tracks and drums): Mode 2 (RC)">
+
+*Mode 2 in the RCs (pad 25 of Pattern Settings): row 3 = dynamics (since RC2, green: random micro-step and velocity changes in 8 levels), row 4 = random-mutate (since RC2, peach: the chance that the step's notes jump an octave or to another note of the scale). With Record and this view on screen, what sounds is written into the pattern. On the drums, row 4's pads 25-28 mutate the sample.*
+
+<img src="img/view-probabilidad-3-en.svg" width="640" alt="Probability view (note tracks and drums): Mode 2 (Beta) (Beta 5.56 only)">
+
+*Beta 5.56 only, mode 2: one set of pads per step — 17 no note change (white), 18-20 another note of the scale (×1, ×2, ×4; peach), 21 / 22 an octave up (low / high; sand), 23 / 24 an octave up or down (sand), 25 no dynamics (white), 26 ghost, 27 accent staccato, 28 length (green), 32 micro steps (teal). Octave ▼ / ▲ = the track's factor (×0, ×1, ×2, ×4, ×8), which multiplies every chance. On the drums: another sample instead of another note.*
