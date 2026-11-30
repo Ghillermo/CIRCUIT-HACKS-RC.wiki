@@ -2,15 +2,15 @@
 
 *[English version](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes) · [Inicio](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Home#en-español) · [Funciones](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-ES) · [Guía por vistas](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html)*
 
-Una de las cinco páginas de [Funciones](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-ES): cada función explicada, con sus imágenes y las animaciones de sus procesos. Cada título enlaza con su entrada ilustrada de la lista de características; la [guía por vistas](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html) lo explica todo vista por vista.
+Una de las cinco páginas de [Funciones](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-ES): cada función explicada, con sus imágenes y las animaciones de sus procesos. Cada título enlaza con su apartado de la [guía por vistas](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html), el manual, donde cada función está en el capítulo de su vista.
 
 **Contenido**
 
-- **[Nuevos modos de control](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES)** — [Morph de patches (solo Beta 5.56)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#morph-de-patches-solo-beta-556) · [Motor de las pistas MIDI (pad 27)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#motor-de-las-pistas-midi-pad-27) · [Step-drummer](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#step-drummer) · [Secuenciador de efectos](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#secuenciador-de-efectos) · [Song pointer (Master FX)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#song-pointer-master-fx) · [Sample capturado](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#sample-capturado) · [Glitch (pad 6) y su asignación](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#glitch-pad-6-y-su-asignación) · [Fila inferior asignable (Master FX / FX)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#fila-inferior-asignable-master-fx--fx) · [Random-mutate por paso](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#random-mutate-por-paso) · [Frecuencia y dinámicas por paso](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#frecuencia-y-dinámicas-por-paso) · [Cadenas de patrones y escenas](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#cadenas-de-patrones-y-escenas) · [Mutate de patrones (solo Beta 5.56)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#mutate-de-patrones-solo-beta-556) · [Nudge y órdenes de reproducción](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#nudge-y-órdenes-de-reproducción) · [Arpegiador (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#arpegiador-desde-rc2) · [Rollers de micropasos de los drums (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#rollers-de-micropasos-de-los-drums-desde-rc2) · [Escala propia (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#escala-propia-desde-rc2) · [Pantalla de acordes (desde RC4)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#pantalla-de-acordes-desde-rc4) · [Parejas estéreo de drums (desde RC4)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#parejas-estéreo-de-drums-desde-rc4) · [Carril extra de los drums (solo Beta 5.56)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#carril-extra-de-los-drums-solo-beta-556) · [Modo muestra de las pistas MIDI (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#modo-muestra-de-las-pistas-midi-desde-rc2) · [Matriz de modulación del sinte propio (desde RC2.02)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#matriz-de-modulación-del-sinte-propio-desde-rc202) · [Secuenciador de saltos de MIDI 1 / 2 (solo Beta 5.56)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#secuenciador-de-saltos-de-midi-1--2-solo-beta-556) · [FM de 4 operadores (desde RC4)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#fm-de-4-operadores-desde-rc4) · [FM de 8 operadores (solo Beta 5.56)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#fm-de-8-operadores-solo-beta-556) · [Wavetable (solo Beta 5.56)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#wavetable-solo-beta-556) · [Master FX desde RC2: gesto mecánico, Glitch, Digitise y guardado por sesión](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#master-fx-desde-rc2-gesto-mecánico-glitch-digitise-y-guardado-por-sesión)
+- **[Nuevos modos de control](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES)** — [Morph de patches (desde RC6)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#morph-de-patches-desde-rc6) · [Motor de las pistas MIDI (pad 27)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#motor-de-las-pistas-midi-pad-27) · [Step-drummer](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#step-drummer) · [Secuenciador de efectos](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#secuenciador-de-efectos) · [Song pointer (Master FX)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#song-pointer-master-fx) · [Sample capturado](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#sample-capturado) · [Glitch (pad 6) y su asignación](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#glitch-pad-6-y-su-asignación) · [Fila inferior asignable (Master FX / FX)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#fila-inferior-asignable-master-fx--fx) · [Random-mutate por paso](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#random-mutate-por-paso) · [Frecuencia y dinámicas por paso](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#frecuencia-y-dinámicas-por-paso) · [Cadenas de patrones y escenas](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#cadenas-de-patrones-y-escenas) · [Mutate de patrones (desde RC6)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#mutate-de-patrones-desde-rc6) · [Nudge y órdenes de reproducción](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#nudge-y-órdenes-de-reproducción) · [Arpegiador (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#arpegiador-desde-rc2) · [Rollers de micropasos de los drums (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#rollers-de-micropasos-de-los-drums-desde-rc2) · [Escala propia (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#escala-propia-desde-rc2) · [Pantalla de acordes (desde RC4)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#pantalla-de-acordes-desde-rc4) · [Parejas estéreo de drums (desde RC4)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#parejas-estéreo-de-drums-desde-rc4) · [Carril extra de los drums (desde RC6)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#carril-extra-de-los-drums-desde-rc6) · [Modo muestra de las pistas MIDI (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#modo-muestra-de-las-pistas-midi-desde-rc2) · [Matriz de modulación del sinte propio (desde RC2.02)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#matriz-de-modulación-del-sinte-propio-desde-rc202) · [Secuenciador de saltos de MIDI 1 / 2 (desde RC6)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#secuenciador-de-saltos-de-midi-1--2-desde-rc6) · [FM de 4 operadores (desde RC4)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#fm-de-4-operadores-desde-rc4) · [FM de 8 operadores (desde RC6)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#fm-de-8-operadores-desde-rc6) · [Wavetable (desde RC6)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#wavetable-desde-rc6) · [Master FX desde RC2: gesto mecánico, Glitch, Digitise y guardado por sesión](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#master-fx-desde-rc2-gesto-mecánico-glitch-digitise-y-guardado-por-sesión)
 
-## [Morph de patches (solo Beta 5.56)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c1-morph)
+## [Morph de patches (desde RC6)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-morph)
 
-**Solo Beta 5.56.** En la vista Preset de Synth 1 / 2 o de MIDI 1 / 2 (sinte propio, con su FM de 8 operadores): **mantén de dos a cuatro patches** 0,4 s y un knob pasa de uno a otro, con LFO, envolvente y un morph lento.
+**Desde RC6.** En la vista Preset de Synth 1 / 2 o de MIDI 1 / 2 (sinte propio, con su FM de 8 operadores): **mantén de dos a cuatro patches** 0,4 s y un knob pasa de uno a otro, con LFO, envolvente y un morph lento.
 
 **Para qué sirve:** Mantén de dos a cuatro patches de la misma pista y un knob pasa de uno a otro; dos LFO, una envolvente y un morph lento medido en compases también pueden recorrer esa cadena por ti. Convierte unos pocos sonidos guardados en un solo sonido que evoluciona, para tocar en directo, en Synth 1 / 2 y en el sinte propio de MIDI 1 / 2.
 
@@ -25,16 +25,16 @@ Una de las cinco páginas de [Funciones](https://github.com/Ghillermo/CIRCUIT-HA
 
 **A tener en cuenta:**
 
-- *(solo Beta 5.56)* No se guarda nada: el morph es para tocar en directo.
+- *(desde RC6)* No se guarda nada: el morph es para tocar en directo.
 - Los parámetros continuos se mezclan; los de tipo (onda, algoritmo, modo…) toman el del patch más cercano. En MIDI 1 / 2 también se mezcla el FM de 8 operadores.
 - Un morph a la vez: mantener patches 0,4 s en la vista Preset de otra pista abre el morph de esa pista y para el anterior (su sonido se queda donde está); un toque allí solo carga ese patch.
 - El morph sigue sonando en las otras vistas. Todo el detalle: [Vista Preset de Synth 1 / 2](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#synth-preset).
 
-<img src="img/anim-morph-es.svg" width="640" alt="Paso a paso: Hacer morph entre patches (solo Beta 5.56)">
+<img src="img/anim-morph-es.svg" width="640" alt="Paso a paso: Hacer morph entre patches (desde RC6)">
 
-*[Paso a paso: Hacer morph entre patches (solo Beta 5.56)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#hacer-morph-entre-patches-solo-beta-556)*
+*[Paso a paso: Hacer morph entre patches (desde RC6)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#hacer-morph-entre-patches-desde-rc6)*
 
-## [Motor de las pistas MIDI (pad 27)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c2-motor-midi)
+## [Motor de las pistas MIDI (pad 27)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-motor-midi)
 
 **Desde RC2.08:** un teclado externo por el canal de MIDI 1 / 2 (USB o DIN) toca su sinte propio; sus notas no se reenvían a la salida MIDI. El pad 27 de la vista Preset de MIDI 1 / 2 elige el motor: apagado, **línea**, **oscilador**, **VA-drum**, **granular**, **muestra** (desde RC2), **secuenciador de efectos** y, **desde RC4**, **FM**. **Desde RC4** un toque los abre como una fila en los pads 17-24 (toca uno para elegirlo; antes, cada toque pasaba al siguiente) y Shift + pad 27 pasa al siguiente. Los pads 1-5 eligen la página de knobs; 28 = dos osciladores, 29 = orden de la cadena, 30 = step-drummer, 31 = velocity (VA-drum). **Desde RC2:** Clear + un pad de página = los valores de esa página a los iniciales; las filas 2-3 guardan patches.
 
@@ -44,9 +44,9 @@ Una de las cinco páginas de [Funciones](https://github.com/Ghillermo/CIRCUIT-HA
 
 1. Pulsa **MIDI 1** o **MIDI 2** y luego **Preset**. *(desde RC4)* También: el botón de la pista otra vez con su vista Note en pantalla, o **Shift + MIDI 1 / 2**.
 2. *(desde RC4)* Un toque al **pad 27** abre la fila de motores en los pads 17-24, el motor actual brillante: apagado (blanco), entrada de línea (ámbar), oscilador (verde), VA-drum (naranja), granular (magenta), muestra (verde azulado), secuenciador de efectos (azul) y FM (violeta). Toca uno para elegirlo; el **pad 27** otra vez vuelve a los huecos de patches; **Shift + pad 27** pasa al motor siguiente.
-3. *(solo Beta 5.56)* La fila es: sin voz (blanco), solo VCA / VCF / FX (la entrada de línea), oscilador, VA-drum, wavetable (arena), muestra, granular y FM; el secuenciador de efectos es el **pad 31** con «sin voz» (azul tenue; un toque lo enciende).
-4. Los **pads 1-5** eligen la página de knobs: 1 VCA-VCF, 2 OSC 1 (la del granular en ese motor), 3 OSC 2, 4 knobs secuenciables (*(desde RC4)* **Shift + pad 4** = no secuenciables), 5 modulación; el **pad 6** = la matriz de modulación *(desde RC2.02)*. **Shift** da a cada página una segunda capa. *(solo Beta 5.56)* Los pads 1 y 4 cambian de sitio: pad 1 = knobs secuenciables, pad 4 = filtro / VCA.
-5. **Pad 28** = uno / dos osciladores (oscilador y VA-drum); **pad 29** = el orden de la cadena, VCA → FX → filtro o filtro → VCA → FX (*(solo Beta 5.56)* de fábrica, el filtro primero); **pad 30** = step-drummer; **pad 31** = velocity → envolventes (VA-drum); **pad 32** = modo de voz *(desde RC4)*.
+3. *(desde RC6)* La fila es: sin voz (blanco), solo VCA / VCF / FX (la entrada de línea), oscilador, VA-drum, wavetable (arena), muestra, granular y FM; el secuenciador de efectos es el **pad 31** con «sin voz» (azul tenue; un toque lo enciende).
+4. Los **pads 1-5** eligen la página de knobs: 1 VCA-VCF, 2 OSC 1 (la del granular en ese motor), 3 OSC 2, 4 knobs secuenciables (*(desde RC4)* **Shift + pad 4** = no secuenciables), 5 modulación; el **pad 6** = la matriz de modulación *(desde RC2.02)*. **Shift** da a cada página una segunda capa. *(desde RC6)* Los pads 1 y 4 cambian de sitio: pad 1 = knobs secuenciables, pad 4 = filtro / VCA.
+5. **Pad 28** = uno / dos osciladores (oscilador y VA-drum); **pad 29** = el orden de la cadena, VCA → FX → filtro o filtro → VCA → FX (*(desde RC6)* de fábrica, el filtro primero); **pad 30** = step-drummer; **pad 31** = velocity → envolventes (VA-drum); **pad 32** = modo de voz *(desde RC4)*.
 6. *(desde RC4)* Mantener un pad de página ½ s la enseña solo mientras lo mantienes. **Clear + un pad de página** = esa página a sus valores iniciales *(desde RC2)*; **Clear + el botón de la pista** = todos los valores del motor por defecto (el motor elegido se queda).
 
 **A tener en cuenta:**
@@ -68,7 +68,7 @@ Una de las cinco páginas de [Funciones](https://github.com/Ghillermo/CIRCUIT-HA
 
 *[Paso a paso: Elegir el modo de voz del sinte propio (desde RC4)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#elegir-el-modo-de-voz-del-sinte-propio-desde-rc4)*
 
-## [Step-drummer](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c3-step-drummer)
+## [Step-drummer](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-step-drummer)
 
 Secuenciación por **pares de pasos** sobre el patrón: pads 1-16 pasos, 17-24 destino / macro, los 8 knobs = los 8 pares (pitch u velocity). MIDI: vista Preset, pad 30. Sintes: vista de la fuente, pad 30. Grabando, los pasos tocados se graban en tiempo real.
 
@@ -98,7 +98,7 @@ Secuenciación por **pares de pasos** sobre el patrón: pads 1-16 pasos, 17-24 d
 
 *[Paso a paso: Secuenciar un destino con el step-drummer](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#secuenciar-un-destino-con-el-step-drummer)*
 
-## [Secuenciador de efectos](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c4-fx-seq)
+## [Secuenciador de efectos](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-fx-seq)
 
 Estado **azul** del pad 27: el step-drummer de la pista elige, en cada par de pasos, **un hueco de la fila inferior de Master FX** (0 = nada); suena en los pasos con nota. El knob avanza despacio (**un hueco cada ~48 pasos de giro**) y se ilumina con el **color del efecto** elegido. **Un hueco sin efecto asignado** toca, **desde RC4**, el efecto de arriba de su columna (pad 26 = pad 1 de Master FX … pad 30 = pad 5), con sus knobs; antes no hacía nada: asigna los efectos a la fila inferior de Master FX (ver «Fila inferior asignable»). **Desde RC2:** al final del recorrido está el valor **random** (LED blanco): en cada paso con nota suena uno de la lista al azar (los huecos con efecto asignado y el gesto mecánico del pad 31).
 
@@ -123,7 +123,7 @@ Estado **azul** del pad 27: el step-drummer de la pista elige, en cada par de pa
 
 *Secuenciador de efectos: cada knob = el hueco de la fila inferior de Master FX para su par de pasos.*
 
-## [Song pointer (Master FX)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c5-song-pointer)
+## [Song pointer (Master FX)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-song-pointer)
 
 Pads 9-24 = pasos 1-16: un paso mantenido = retrigger; dos pasos = frase momentánea. **Modo frase** (una frase fijada): Shift + paso = inicio (fin 16); un toque = el fin; Shift + otro paso = nuevo inicio; Shift + el inicio o el pad 9 blanco = salir.
 
@@ -155,7 +155,7 @@ Pads 9-24 = pasos 1-16: un paso mantenido = retrigger; dos pasos = frase moment�
 
 *[Paso a paso: Repetir una frase con el modo frase](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#repetir-una-frase-con-el-modo-frase)*
 
-## [Sample capturado](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c6-sample)
+## [Sample capturado](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-sample)
 
 **Pad 32** (rojo) graba la salida; **pad 7** (amarillo) la toca: K1 pitch, K2 modo (one-shot / gate / loop por color), K3 start, K4 end. El sample se asigna a la fila inferior (pad 7 + pad de abajo) y puede sustituir a un drum.
 
@@ -173,7 +173,7 @@ Pads 9-24 = pasos 1-16: un paso mantenido = retrigger; dos pasos = frase moment�
 
 - El sample que suena pasa por los efectos de Master FX; la captura graba la salida sin ellos. *(desde RC2.01)* Los dos van antes del filtro master: el filtro actúa sobre el sample al sonar y la captura no lo lleva.
 - Vive en la memoria: se pierde al apagar, salvo que haya sustituido a un drum y hayas guardado el proyecto; entonces se escribe en el pack si cabe (escribe en la tarjeta: no en las versiones «S» ni en el pack interno).
-- *(solo Beta 5.56)* Con el bucle enganchado sonando, cargar otro proyecto u otro pack (parado) no lo para: **Play** parpadea en verde y el proyecto nuevo empieza cuando el bucle da la vuelta; Play otra vez = empezar ya.
+- *(desde RC6)* Con el bucle enganchado sonando, cargar otro proyecto u otro pack (parado) no lo para: **Play** parpadea en verde y el proyecto nuevo empieza cuando el bucle da la vuelta; Play otra vez = empezar ya.
 - También puede ser la fuente del granular y del modo muestra de las pistas MIDI (Shift + K8 en la página del granular). Detalle: [Master FX](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#master-fx).
 
 <img src="img/feat-sample-1-es.svg" width="640" alt="Sample capturado.">
@@ -184,7 +184,7 @@ Pads 9-24 = pasos 1-16: un paso mantenido = retrigger; dos pasos = frase moment�
 
 *[Paso a paso: Capturar un sample y sustituir un drum por él](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#capturar-un-sample-y-sustituir-un-drum-por-él)*
 
-## [Glitch (pad 6) y su asignación](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c7-glitch-pad)
+## [Glitch (pad 6) y su asignación](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-glitch-pad)
 
 **Mantén el pad 6** de Master FX: la salida se rompe y se retrasa como una cinta. K1 velocidad, K2 repetición, K3 retraso, K4 caos (mitad de abajo) o sobrecarga (mitad de arriba). **Pad 6 mantenido + un pad de la fila inferior** = ese hueco también es un Glitch, con su copia de K1-K4.
 
@@ -212,7 +212,7 @@ Pads 9-24 = pasos 1-16: un paso mantenido = retrigger; dos pasos = frase moment�
 
 *[Paso a paso: Poner un efecto en un hueco de Master FX](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#poner-un-efecto-en-un-hueco-de-master-fx)*
 
-## [Fila inferior asignable (Master FX / FX)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c8-fila-inferior)
+## [Fila inferior asignable (Master FX / FX)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-fila-inferior)
 
 Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: ese hueco guarda el efecto con una copia de sus parámetros. Se guarda con el proyecto.
 
@@ -234,7 +234,7 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 → [Paso a paso: Poner un efecto en un hueco de Master FX](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#poner-un-efecto-en-un-hueco-de-master-fx) — más arriba, en [Glitch (pad 6) y su asignación](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#glitch-pad-6-y-su-asignación)
 
-## [Random-mutate por paso](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c9-random-mutate)
+## [Random-mutate por paso](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-random-mutate)
 
 **Desde RC2.** En la vista de probabilidad, en modo 2 (**pad 25** de Pattern Settings), la fila 4 da a cada paso una probabilidad de que sus notas salten de octava o cambien a otra nota de la escala al sonar.
 
@@ -244,15 +244,15 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 1. En Synth 1 / 2 o MIDI 1 / 2 abre **Pattern Settings** y toca el **pad 25**: la vista de probabilidad en modo 2.
 2. Mantén un paso con notas (pads 1-16) y toca un pad de la **fila 4** (melocotón): 25 apagado; 26 octava 6 %; 27 escala 6 %; 28 las dos 6 %; 29 escala 12 %; 30 octava 12 %; 31 escala 25 %; 32 octava 25 % y escala 50 %.
-3. *(solo Beta 5.56)* Las filas 3-4 son una sola botonera por paso: 17 sin cambios; 18-20 otra nota de la escala (×1, ×2, ×4); 21 / 22 una octava arriba (baja / alta); 23 / 24 una octava arriba o abajo (baja / alta); 25 sin dinámicas; 26 ghost (velocity de −32 a 0); 27 accent staccato (velocity hasta +64, la nota más corta); 28 longitud (de la mitad al doble); 32 micropasos sí / no.
-4. *(solo Beta 5.56)* **Octave ▼ / ▲** con esta vista abierta = el factor de la pista (×0, ×1, ×2, ×4, ×8; de fábrica ×1), que multiplica todas las probabilidades: con ×1, nota y octava 6 % por cada ×1 del pad, dinámicas y micropasos 25 %.
+3. *(desde RC6)* Las filas 3-4 son una sola botonera por paso: 17 sin cambios; 18-20 otra nota de la escala (×1, ×2, ×4); 21 / 22 una octava arriba (baja / alta); 23 / 24 una octava arriba o abajo (baja / alta); 25 sin dinámicas; 26 ghost (velocity de −32 a 0); 27 accent staccato (velocity hasta +64, la nota más corta); 28 longitud (de la mitad al doble); 32 micropasos sí / no.
+4. *(desde RC6)* **Octave ▼ / ▲** con esta vista abierta = el factor de la pista (×0, ×1, ×2, ×4, ×8; de fábrica ×1), que multiplica todas las probabilidades: con ×1, nota y octava 6 % por cada ×1 del pad, dinámicas y micropasos 25 %.
 5. Al sonar, cada nota de un acorde se sortea aparte, cada vez que suena el paso. Sin **Record** el cambio suena esa vez; con Record (y esta vista en pantalla) se escribe en el paso.
 
 **A tener en cuenta:**
 
 - *(desde RC2)* Se guarda en el paso, con el patrón y el proyecto; las notas ligadas no cambian. «Otra nota de la escala» sigue la escala del proyecto, también la propia y Jankó.
 - **Clear + pad 25** en Pattern Settings borra las dinámicas y el random-mutate de todos los pasos del patrón (la frecuencia se queda).
-- En los drums la misma vista cambia el sample en lugar de la nota (ver «Frecuencia y dinámicas por paso»). *(solo Beta 5.56)* El factor se guarda con el proyecto; con ×8, el pad 24 cambia todas las notas.
+- En los drums la misma vista cambia el sample en lugar de la nota (ver «Frecuencia y dinámicas por paso»). *(desde RC6)* El factor se guarda con el proyecto; con ×8, el pad 24 cambia todas las notas.
 - Detalle: [Vista de probabilidad](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#probabilidad).
 
 <img src="img/feat-random-mutate-1-es.svg" width="640" alt="Vista de probabilidad: fila 3 = probabilidad del paso (original), fila 4 = random-mutate.">
@@ -263,7 +263,7 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 *[Paso a paso: Hacer que las notas de un paso muten (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#hacer-que-las-notas-de-un-paso-muten-desde-rc2)*
 
-## [Frecuencia y dinámicas por paso](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c10-frecuencia-dinamicas)
+## [Frecuencia y dinámicas por paso](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-frecuencia-dinamicas)
 
 **Desde RC2.** En la vista de probabilidad de las pistas de notas: **fila 4 = cada cuántas vueltas del patrón suena el paso** (1-8). Con el **pad 25 de Pattern Settings**: fila 3 = **dinámicas** aleatorias (velocity, posición y duración), fila 4 = random-mutate.
 
@@ -273,7 +273,7 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 1. **Frecuencia:** pulsa **Pattern Settings** dos veces (modo 1); mantén un paso con notas y toca un pad de la **fila 4** (amarillo): n de 1 a 8, el paso suena en la última de cada n vueltas.
 2. **Dinámicas:** en Pattern Settings toca el **pad 25** (modo 2); mantén un paso y toca un pad de la **fila 3**, de izquierda a derecha: sin cambios; drunk (±2 micropasos); drunk y acentos; acentos (velocity de 0 a +32); arrastre y acentos (de −1 a +3 micropasos); arrastre; dinámica equilibrada (±32); dinámica de acentos (de −32 a +64).
-3. *(solo Beta 5.56)* En el modo 2 las dinámicas son los pads 25-28 de la botonera común (sin dinámicas, ghost, accent staccato, longitud) y el pad 32 los micropasos (ver «Random-mutate por paso»).
+3. *(desde RC6)* En el modo 2 las dinámicas son los pads 25-28 de la botonera común (sin dinámicas, ghost, accent staccato, longitud) y el pad 32 los micropasos (ver «Random-mutate por paso»).
 4. **Drums** *(desde RC2)*: la misma vista para un drum (Pattern Settings dos veces = modo 1, la frecuencia en la fila 4; **pad 25** de su Pattern Settings = modo 2); elige un paso con golpe. En las RC, la fila 3 del modo 2 = dinámicas (solo retrasan el golpe dentro de su paso) y los pads 25-28 = random-mutate del sample (nada, 25 % ±1 en su fila de 8, 25 % ±8 a otra fila, 12 % de cada uno).
 5. **Clear + pad 25** en el Pattern Settings de una pista de notas borra las dinámicas y el random-mutate de todos los pasos del patrón; la frecuencia se queda.
 
@@ -282,7 +282,7 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 - *(desde RC2)* Todo se guarda con el paso (patrón y proyecto) y viaja al duplicar el patrón y con Nudge.
 - Cada patrón cuenta sus vueltas desde Play; los contadores vuelven a empezar al parar.
 - Con **Record** y el modo 2 en pantalla, lo que suena (la nota mutada, la dinámica) se escribe en el patrón de esa pista *(desde RC4.05)*.
-- *(solo Beta 5.56)* El modo 2 de un drum usa la botonera común: los pads 18-20 otro sample de su fila (±1), los 21-24 otra fila (+8 o ±8), el pad 26 baja la velocity y añade un roller al azar, el 27 la sube y el pad 32 mueve el paso entero hasta 2 micropasos. Detalle: [Vista de probabilidad](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#probabilidad).
+- *(desde RC6)* El modo 2 de un drum usa la botonera común: los pads 18-20 otro sample de su fila (±1), los 21-24 otra fila (+8 o ±8), el pad 26 baja la velocity y añade un roller al azar, el 27 la sube y el pad 32 mueve el paso entero hasta 2 micropasos. Detalle: [Vista de probabilidad](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#probabilidad).
 
 → [Paso a paso: Hacer que las notas de un paso muten (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#hacer-que-las-notas-de-un-paso-muten-desde-rc2) — más arriba, en [Random-mutate por paso](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#random-mutate-por-paso)
 
@@ -290,7 +290,7 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 *[Paso a paso: Hacer que un paso suene cada n vueltas (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#hacer-que-un-paso-suene-cada-n-vueltas-desde-rc2)*
 
-## [Cadenas de patrones y escenas](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c11-cadenas)
+## [Cadenas de patrones y escenas](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-cadenas)
 
 **Desde RC2.** Cada patrón puede llevar una regla «suena n veces, luego salta a B; la vez siguiente, a C». **Shift + Octave ▲ / ▼** en la vista Patterns activa / desactiva el **modo cadena** de todo el proyecto; cada escena recuerda el modo con que se guardó.
 
@@ -320,9 +320,9 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 *[Paso a paso: Repetir una escena (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#repetir-una-escena-desde-rc2)*
 
-## [Mutate de patrones (solo Beta 5.56)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c12-mutate-patrones)
+## [Mutate de patrones (desde RC6)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-mutate-patrones)
 
-**Solo Beta 5.56.** Portado del Pattern Mutate de [Rhythm Plus de mefisme](https://github.com/mefisme/rhythm-plus) (licencia MIT). En la vista Patterns o en el Mixer, **Shift + un toque a Duplicate** da a cada pista elegida una lista corta de patrones de su cadena, en otro orden, que suena en bucle en lugar de la cadena. Los patrones no cambian.
+**Desde RC6.** Portado del Pattern Mutate de [Rhythm Plus de mefisme](https://github.com/mefisme/rhythm-plus) (licencia MIT). En la vista Patterns o en el Mixer, **Shift + un toque a Duplicate** da a cada pista elegida una lista corta de patrones de su cadena, en otro orden, que suena en bucle en lugar de la cadena. Los patrones no cambian.
 
 **Para qué sirve:** Cada pista elegida recibe una lista corta de patrones sacados de su cadena, en otro orden, que suena en bucle en lugar de la cadena; los patrones no cambian. Variaciones del arreglo al momento que vuelven con las escenas; está portado del Pattern Mutate de Rhythm Plus de mefisme (licencia MIT).
 
@@ -336,12 +336,12 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 **A tener en cuenta:**
 
-- *(solo Beta 5.56)* En la vista Patterns se apagan los patrones que no están en la lista de una pista que muta (el que suena conserva su color). Un ajuste nuevo se oye al momento, y volver a un valor devuelve la misma lista.
+- *(desde RC6)* En la vista Patterns se apagan los patrones que no están en la lista de una pista que muta (el que suena conserva su color). Un ajuste nuevo se oye al momento, y volver a un valor devuelve la misma lista.
 - Con las cadenas de patrones, una pista que muta toca su lista y las demás siguen sus reglas; para una pista que muta la cadena termina con el último patrón de su lista, así que las escenas encadenadas cambian cuando las listas terminan.
 - Se guarda con el proyecto y en cada escena (qué pistas mutan, la semilla, los ajustes): al volver a una escena vuelve la misma lista; una escena guardada sin listas las termina.
 - En las vistas de pista, Shift + Duplicate sigue siendo lo del original. Detalle: [Vista Patterns y cadenas de patrones](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#patterns).
 
-## [Nudge y órdenes de reproducción](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c13-nudge-ordenes)
+## [Nudge y órdenes de reproducción](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-nudge-ordenes)
 
 **Desde RC2.** En la vista Pattern Settings: **pad 26 = Nudge** (mueve el contenido de los pasos elegidos), **pad 27 = orden fractal**, **pad 28 = orden deconstruido**. En todas las pistas, drums incluidos.
 
@@ -366,7 +366,7 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 *[Paso a paso: Mover los pasos de un patrón (Nudge) (desde RC4.05)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#mover-los-pasos-de-un-patrón-nudge-desde-rc405)*
 
-## [Arpegiador (desde RC2)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c14-arpegiador)
+## [Arpegiador (desde RC2)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-arpegiador)
 
 **Desde RC2.** En la vista Pattern Settings de una pista de notas: **Shift + pad 25** = arpegiador del patrón encendido / apagado, **Shift + pads 27-32** = su orden (fractal, deconstruido, arriba, abajo, ping-pong, aleatorio), independiente de la dirección del patrón.
 
@@ -408,7 +408,7 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 *[Paso a paso: Gate por pulsación o longitud fija (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#gate-por-pulsación-o-longitud-fija-desde-rc2)*
 
-## [Rollers de micropasos de los drums (desde RC2)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c15-rollers)
+## [Rollers de micropasos de los drums (desde RC2)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-rollers)
 
 **Desde RC2.** Filas 1-3 de la vista Note de los drums: mantener un roller hace sonar su drum en cada paso en ese micropaso (dos columnas por drum, micropasos 1-3 y 4-6), en directo; con el transporte parado, al tempo del proyecto.
 
@@ -428,7 +428,7 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 - Los pads 25-28 de la misma vista repiten los cuadros de los drums 4 … 1 (una copia en espejo).
 - En una pareja estéreo, los rollers de Drum 1 / 3 mueven los dos drums. Detalle: [Vista cromática y de escala de los drums](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#drum-cromatica).
 
-## [Escala propia (desde RC2)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c16-escala-propia)
+## [Escala propia (desde RC2)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-escala-propia)
 
 **Desde RC2.** **Shift + Scales** = editor de una escala propia para las pistas de notas: hasta 7 notas sobre la tónica y un **periodo** cualquiera (hasta 24 semitonos) que es la tónica de la siguiente iteración; cada fila de pads es una iteración (dos con 4 notas o menos). Se guarda con el proyecto.
 
@@ -446,7 +446,7 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 - *(desde RC2)* Se guarda con el proyecto; un proyecto nuevo empieza sin escala propia. La tónica es la de la vista Scales, que se elige como siempre.
 - Vale para tocar, para las notas que se iluminan en la secuencia, el cuantizado y el random-mutate (otra nota de la misma iteración).
-- *(solo Beta 5.56)* Una sola disposición Jankó: en la Note ampliada la pareja de arriba repite la de abajo, y con una tecla mantenida Octave mueve solo la otra pareja (no se guarda: al apagar vuelve a 0).
+- *(desde RC6)* Una sola disposición Jankó: en la Note ampliada la pareja de arriba repite la de abajo, y con una tecla mantenida Octave mueve solo la otra pareja (no se guarda: al apagar vuelve a 0).
 - Detalle: [Vista Scales y escala propia](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#escalas).
 
 <img src="img/anim-escala-propia-es.svg" width="640" alt="Paso a paso: Hacer una escala propia (desde RC2)">
@@ -457,7 +457,7 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 *[Paso a paso: Encender la disposición Jankó (desde RC4)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#encender-la-disposición-jankó-desde-rc4)*
 
-## [Pantalla de acordes (desde RC4)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c17-acordes)
+## [Pantalla de acordes (desde RC4)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-acordes)
 
 **Desde RC4.** En la **Note ampliada** de Synth 1 / 2 y MIDI 1 / 2, **Shift + pad 8** abre la pantalla de acordes: fila 1 el tipo, fila 2 la inversión y los modificadores, filas 3-4 las fundamentales; cada fundamental toca su acorde mientras se mantiene.
 
@@ -467,7 +467,7 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 1. Abre la Note ampliada (**Note** dos veces) y pulsa **Shift + pad 8** (amarillo con Shift, verde mientras está encendida); el mismo gesto la apaga.
 2. **Fila 1** = el tipo: mayor, menor, 7, m7, maj7, sus4, dim, aum; **Shift + pads 1-7**: sus2, 6, m6, add9, 9, 7sus4, quinta (amarillos con Shift, el elegido blanco).
-3. **Fila 2:** pads 9-12 la inversión (fundamental, 1.ª, 2.ª, 3.ª; azul), pad 13 voicing abierto, pad 14 la fundamental una octava abajo, pad 15 diatónico (las terceras de la escala del proyecto), pad 16 el latch del acorde (*(solo Beta 5.56)* el acorde inverso, reflejado hacia abajo desde la fundamental); los pads 13-16 en verde encendidos.
+3. **Fila 2:** pads 9-12 la inversión (fundamental, 1.ª, 2.ª, 3.ª; azul), pad 13 voicing abierto, pad 14 la fundamental una octava abajo, pad 15 diatónico (las terceras de la escala del proyecto), pad 16 el latch del acorde (*(desde RC6)* el acorde inverso, reflejado hacia abajo desde la fundamental); los pads 13-16 en verde encendidos.
 4. **Filas 3-4** = las fundamentales, las mismas notas que el teclado de la vista Note: mantén una y suena su acorde (hasta 6 notas, con la velocity del pad).
 5. **Shift + fundamental** = latch del acorde: sigue sonando hasta que vuelves a pulsar esa fundamental, **Clear + el botón de la pista** (que además reinicia la pista: los macros de Synth 1 / 2 a los del patch cargado, el sinte propio de MIDI 1 / 2 a sus valores iniciales) o se apaga la pantalla (con Shift, su fundamental en verde azulado brillante).
 
@@ -482,7 +482,7 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 *[Paso a paso: Tocar acordes con un pad (desde RC4)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#tocar-acordes-con-un-pad-desde-rc4)*
 
-## [Parejas estéreo de drums (desde RC4)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c18-pareja-estereo)
+## [Parejas estéreo de drums (desde RC4)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-pareja-estereo)
 
 **Desde RC4.** **Mantén Drum 1 y pulsa Drum 2** (o Drum 3 + Drum 4): Drum 1 / 3 suena a la izquierda y Drum 2 / 4 a la derecha con el sample siguiente, los dos con los controles y el patrón de Drum 1 / 3; los knobs de Drum 2 / 4 = apertura estéreo (K2), desafinación (K1) y desviaciones. Se guarda con el proyecto.
 
@@ -506,9 +506,9 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 *[Paso a paso: Hacer una pareja estéreo de drums (desde RC4)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#hacer-una-pareja-estéreo-de-drums-desde-rc4)*
 
-## [Carril extra de los drums (solo Beta 5.56)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c19-carril-extra)
+## [Carril extra de los drums (desde RC6)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-carril-extra)
 
-**Solo Beta 5.56.** Cada drum tiene **un carril de automatización más**, guardado en los bits libres de cada paso de su patrón (viaja con Duplicate, Nudge y Shift + Play). De fábrica lleva el **pitch cromático** (los pads de la vista cromática graban ahí; el carril de pitch queda para K1); **Record mantenido + un knob** le asigna otro parámetro y **Record mantenido + un pad cromático** lo devuelve al pitch cromático.
+**Desde RC6.** Cada drum tiene **un carril de automatización más**, guardado en los bits libres de cada paso de su patrón (viaja con Duplicate, Nudge y Shift + Play). De fábrica lleva el **pitch cromático** (los pads de la vista cromática graban ahí; el carril de pitch queda para K1); **Record mantenido + un knob** le asigna otro parámetro y **Record mantenido + un pad cromático** lo devuelve al pitch cromático.
 
 **Para qué sirve:** Cada drum tiene un carril de automatización más, guardado en su propio patrón: de fábrica lleva el pitch cromático de los pads de la vista cromática, y puede llevar en su lugar uno de los knobs nuevos del drum o pasar a bloqueos de estado (los 14 valores de los knobs nuevos por paso, con rampas entre ellos). Una vista de automatización lo enseña, lo escucha y lo edita todo.
 
@@ -522,12 +522,12 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 **A tener en cuenta:**
 
-- *(solo Beta 5.56)* La asignación (carril o bloqueos de estado) se guarda con el proyecto, los valores con el patrón; hasta 80 estados por proyecto. El carril viaja con Duplicate, Nudge y Shift + Play.
+- *(desde RC6)* La asignación (carril o bloqueos de estado) se guarda con el proyecto, los valores con el patrón; hasta 80 estados por proyecto. El carril viaja con Duplicate, Nudge y Shift + Play.
 - En los drums la velocity fija queda en Shift + Velocity (Velocity dos veces fija la vista de automatización).
 - *(desde RC4.02)* Con Record + Play, cada pad de la vista cromática graba un golpe con su tono en su propio paso (su micropaso y su velocity); Shift + Play mueve el tono con su golpe.
 - Detalle: [Vista de pista de un drum](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#drum-pista), [Vista cromática y de escala de los drums](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#drum-cromatica).
 
-## [Modo muestra de las pistas MIDI (desde RC2)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c20-modo-muestra)
+## [Modo muestra de las pistas MIDI (desde RC2)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-modo-muestra)
 
 **Desde RC2.** Un estado nuevo del pad 27 (verde azulado, tras el granular): la pista MIDI toca **un sample del pack de un golpe**, a la altura de la nota (**C3 = nota 60 = como se grabó**), por el filtro, el efecto y el LFO del motor; el VCA se queda abierto y el sample suena entero. La **vista Note ampliada** (Note dos veces) es el selector: filas 3-4 = 16 samples × 4 páginas (Octave ▼ / ▲: los 64 del pack), filas 1-2 = los pasos; **paso mantenido + sample** = sample flip de ese paso, también en vivo con Record.
 
@@ -540,7 +540,7 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 3. **Pads 1-16** = los pasos de la mitad mostrada (**1-16 / 17-32** = la otra mitad): **mantén un paso y toca un sample** = el sample flip de ese paso (melocotón); también puedes mantener un sample y tocar pasos; **Clear + paso** = sin flip.
 4. Toca notas desde la vista Note, el step-drummer o el MIDI de entrada: C3 (nota 60) = como se grabó, una octava arriba = el doble de rápido; cada nota vuelve a empezar el sample, que suena hasta el final.
 5. Con **Record + Play**, tocar un sample graba una nota 60 en el paso que suena, con su flip.
-6. *(desde RC4)* **Estéreo:** el K7 de la página OSC 1 (WAVE; *(solo Beta 5.56)* K3) = la anchura: el sample elegido a la izquierda y el segundo a la derecha (de entrada, el siguiente); **Shift + el sample elegido** en el selector pasa a elegir el segundo.
+6. *(desde RC4)* **Estéreo:** el K7 de la página OSC 1 (WAVE; *(desde RC6)* K3) = la anchura: el sample elegido a la izquierda y el segundo a la derecha (de entrada, el siguiente); **Shift + el sample elegido** en el selector pasa a elegir el segundo.
 
 **A tener en cuenta:**
 
@@ -557,7 +557,7 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 *[Paso a paso: Elegir samples y cambiarlos por paso (sample flip) (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#elegir-samples-y-cambiarlos-por-paso-sample-flip-desde-rc2)*
 
-## [Matriz de modulación del sinte propio (desde RC2.02)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c21-matriz-mod)
+## [Matriz de modulación del sinte propio (desde RC2.02)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-matriz-mod)
 
 **Desde RC2.02.** Con el motor de MIDI 1 / 2 encendido, el **pad 6** de su vista Preset es una página de knobs nueva: **K1-K8 = ocho fuentes** (velocity, nota, azar por nota, LFO 2, envolvente 2, golpe de un drum, posición del patrón, azar por pasos). La **posición** de cada knob es el **destino** (todos los parámetros de las páginas de knobs, 33, un tramo cada uno, en el color de su página) y, dentro del tramo, la **cantidad**. Knobs lentos: dos clics por paso, 16 pasos por destino.
 
@@ -582,7 +582,7 @@ Mantén un efecto de arriba (o el pad 7, o el pad 31) y toca un pad de abajo: es
 
 *[Paso a paso: Llevar una fuente de la matriz a un destino (desde RC2.02)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#llevar-una-fuente-de-la-matriz-a-un-destino-desde-rc202)*
 
-## [Secuenciador de saltos de MIDI 1 / 2 (solo Beta 5.56)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c22-saltos)
+## [Secuenciador de saltos de MIDI 1 / 2 (desde RC6)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-saltos)
 
 Las notas de una pista MIDI hacen saltar el patrón de otra pista al paso que indican.
 
@@ -598,12 +598,12 @@ Las notas de una pista MIDI hacen saltar el patrón de otra pista al paso que in
 
 **A tener en cuenta:**
 
-- *(solo Beta 5.56)* Mientras apunta, la pista no toca notas (ni motor ni MIDI); apuntar apaga el motor, y encender un motor deja de apuntar.
+- *(desde RC6)* Mientras apunta, la pista no toca notas (ni motor ni MIDI); apuntar apaga el motor, y encender un motor deja de apuntar.
 - Valen la probabilidad, el 1 de cada N y el random-mutate del paso; una pista silenciada en el Mixer no hace saltar. MIDI 1 y MIDI 2 pueden apuntar a la vez.
 - Con la misma longitud en las dos pistas, un salto solo se nota la primera vez: usa longitudes distintas, o dos saltos (uno que la mueva y otro que la devuelva).
 - Se guarda con el proyecto. Detalle: [Vista Preset de MIDI 1 / 2](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#midi-preset).
 
-## [FM de 4 operadores (desde RC4)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c23-fm4)
+## [FM de 4 operadores (desde RC4)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-fm4)
 
 **Desde RC4.** Una variante del oscilador del sinte propio de MIDI 1 / 2: **pad 24** de la fila de motores (un toque al pad 27), violeta; sus knobs en el **pad 7**. **K1-K4** = ratio de los operadores 1-4 (con **desafinación fina** en los clics de cada ratio), **K5-K8** = su nivel; **Shift + K1-K4** = a la derecha su ataque, a la izquierda el operador **percusivo** con su propio decay; **Shift + K5** = el **algoritmo** (16; también **manteniendo el pad 7**: los pads 9-24 son los algoritmos, pulsar uno lo elige y suena), **Shift + K6** feedback, **Shift + K7** ruido, **Shift + K8** release (más largo con más velocity).
 
@@ -621,9 +621,9 @@ Las notas de una pista MIDI hacen saltar el patrón de otra pista al paso que in
 **A tener en cuenta:**
 
 - El volumen lo dan los operadores (el VCA del motor se queda abierto); SHAPE, envolvente → forma y LFO → forma de la página OSC 1 marcan el brillo, así que la ADSR, el LFO, la matriz y los carriles mueven el timbre. La velocity y las notas agudas también lo cambian.
-- *(desde RC4)* Con el modo de voz poly, hasta 6 voces FM repartidas entre MIDI 1 y MIDI 2 (3 cada una con las dos en FM poly); *(solo Beta 5.56)* 6 cada una, calculadas aparte del resto del sonido. Ver [Voces del sinte propio](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#midi-voces).
+- *(desde RC4)* Con el modo de voz poly, hasta 6 voces FM repartidas entre MIDI 1 y MIDI 2 (3 cada una con las dos en FM poly); *(desde RC6)* 6 cada una, calculadas aparte del resto del sonido. Ver [Voces del sinte propio](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#midi-voces).
 - Se guarda con los patches del sinte propio y con el proyecto; no tiene CC / NRPN.
-- *(solo Beta 5.56)* Lo sustituye el FM de 8 operadores: los patches de 4 operadores se cargan en él con el mismo sonido. Detalle: [FM de 4 operadores](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#midi-fm).
+- *(desde RC6)* Lo sustituye el FM de 8 operadores: los patches de 4 operadores se cargan en él con el mismo sonido. Detalle: [FM de 4 operadores](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#midi-fm).
 
 → [Paso a paso: Elegir un motor en la fila de motores (desde RC4)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#elegir-un-motor-en-la-fila-de-motores-desde-rc4) — más arriba, en [Motor de las pistas MIDI (pad 27)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Modes-ES#motor-de-las-pistas-midi-pad-27)
 
@@ -635,9 +635,9 @@ Las notas de una pista MIDI hacen saltar el patrón de otra pista al paso que in
 
 *[Paso a paso: Cargar un sonido de partida del FM (desde RC4)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#cargar-un-sonido-de-partida-del-fm-desde-rc4)*
 
-## [FM de 8 operadores (solo Beta 5.56)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c24-fm8)
+## [FM de 8 operadores (desde RC6)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-fm8)
 
-**Solo Beta 5.56.** Sustituye al FM de 4 operadores en el **pad 24** de la fila de motores: **hasta 8 operadores**, cada uno con una **envolvente como la del DX7** (4 rates, 4 niveles), y **56 algoritmos** (los 16 del FM de 4 operadores, los 32 del DX7 y 8 de 8 operadores). Los patches del FM de 4 operadores se cargan convertidos, con el mismo sonido. Página FM = **pad 7** (con la fila de motores cerrada): **pads 9-16** = el operador 1-8 (los que usa el algoritmo encendidos: portadores verdes, moduladores azul claro), **pad 3** = la envolvente de pitch (violeta). **K1** ratio (0,5 … 31 o fijo en Hz), **K2** fino, **K3** nivel, **K4** velocity, **K5-K8** rates R1-R4; con Shift **K1** algoritmo, **K2** feedback, **K3** rate scaling, **K4** level scaling, **K5-K8** niveles L1-L4.
+**Desde RC6.** Sustituye al FM de 4 operadores en el **pad 24** de la fila de motores: **hasta 8 operadores**, cada uno con una **envolvente como la del DX7** (4 rates, 4 niveles), y **56 algoritmos** (los 16 del FM de 4 operadores, los 32 del DX7 y 8 de 8 operadores). Los patches del FM de 4 operadores se cargan convertidos, con el mismo sonido. Página FM = **pad 7** (con la fila de motores cerrada): **pads 9-16** = el operador 1-8 (los que usa el algoritmo encendidos: portadores verdes, moduladores azul claro), **pad 3** = la envolvente de pitch (violeta). **K1** ratio (0,5 … 31 o fijo en Hz), **K2** fino, **K3** nivel, **K4** velocity, **K5-K8** rates R1-R4; con Shift **K1** algoritmo, **K2** feedback, **K3** rate scaling, **K4** level scaling, **K5-K8** niveles L1-L4.
 
 **Para qué sirve:** En la beta el motor FM pasa a tener hasta 8 operadores, cada uno con una envolvente como la del DX7 (4 rates y 4 niveles), y 56 algoritmos: los 16 del FM de 4 operadores, los 32 del DX7 y 8 de 8 operadores. Los patches de 4 operadores se cargan con el mismo sonido, las voces del DX7 se importan con la app de la tarjeta y un mapa del algoritmo enseña y edita el enrutado en los pads.
 
@@ -651,14 +651,14 @@ Las notas de una pista MIDI hacen saltar el patrón de otra pista al paso que in
 
 **A tener en cuenta:**
 
-- *(solo Beta 5.56)* Solo los operadores del algoritmo gastan tiempo del DSP: unas 10 voces con 4 operadores, 6-7 con 6, 5 con 8.
+- *(desde RC6)* Solo los operadores del algoritmo gastan tiempo del DSP: unas 10 voces con 4 operadores, 6-7 con 6, 5 con 8.
 - Se guarda con los patches del sinte propio (una ranura extra del mismo banco de la tarjeta, que crece hasta 8 KB) y con el proyecto; intercambiar o copiar patches entre packs lleva el FM. «Send patches» / «Send pack» de Components ya no los borran (no en el pack interno).
 - Cargar un instrumento de la lista del pad 8 también pone la página 4 y Shift + pad 4 en los knobs que convienen a su familia; los valores no cambian.
 - No tiene CC / NRPN. Voces del DX7: la app de la tarjeta convierte un .syx de 32 voces o de una en parches custom con este FM ([App de la tarjeta y del aparato](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#app-sd)). Detalle: [FM de 8 operadores](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#midi-fm8).
 
-## [Wavetable (solo Beta 5.56)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c25-wavetable)
+## [Wavetable (desde RC6)](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-wavetable)
 
-**Solo Beta 5.56.** El **pad 21** de la fila de motores (arena) = el oscilador leyendo una **wavetable**: los dos osciladores, el FM / ring / sync entre ellos, el filtro, el VCA, la polifonía y los modos de voz siguen igual. **Una tabla por patch, de hasta 9 cuadros**, para los dos osciladores; cada uno con su **posición**: **K3** de la página OSC 1 / OSC 2 (WAVE; en la Beta 5.24-5.26, K7), K7 = LFO → posición, Shift + K3 = envolvente → posición. **SHAPE** (K4) y envolvente / LFO → shape (Shift + K4 / Shift + K7) = **warp**, una doblez de la fase.
+**Desde RC6.** El **pad 21** de la fila de motores (arena) = el oscilador leyendo una **wavetable**: los dos osciladores, el FM / ring / sync entre ellos, el filtro, el VCA, la polifonía y los modos de voz siguen igual. **Una tabla por patch, de hasta 9 cuadros**, para los dos osciladores; cada uno con su **posición**: **K3** de la página OSC 1 / OSC 2 (WAVE; en la Beta 5.24-5.26, K7), K7 = LFO → posición, Shift + K3 = envolvente → posición. **SHAPE** (K4) y envolvente / LFO → shape (Shift + K4 / Shift + K7) = **warp**, una doblez de la fase.
 
 **Para qué sirve:** Un motor wavetable para el sinte propio: el oscilador lee una tabla de hasta 9 cuadros por patch y la recorre con un knob de posición, un LFO o la envolvente, mientras los dos osciladores, el FM / ring / sync, el filtro, el VCA y la polifonía funcionan como siempre. Llena la tabla con las 16 wavetables del sinte de stock o con ciclos sueltos cortados de los samples del pack.
 
@@ -672,12 +672,12 @@ Las notas de una pista MIDI hacen saltar el patrón de otra pista al paso que in
 
 **A tener en cuenta:**
 
-- *(solo Beta 5.56)* Una tabla por patch, para los dos osciladores: se guarda con los patches del sinte propio y con el proyecto; los patches de wavetable se ven en arena en la lista de patches.
+- *(desde RC6)* Una tabla por patch, para los dos osciladores: se guarda con los patches del sinte propio y con el proyecto; los patches de wavetable se ven en arena en la lista de patches.
 - Cada cuadro tiene 18 versiones de banda limitada, así que los agudos no hacen aliasing; con el warp lejos del centro, los extremos suenan algo más apagados.
 - La primera vez la tabla viene llena con la 7.ª (digital saw-square). Al cambiar de tabla, los cuadros nuevos entran uno a uno (un momento de mezcla mientras tanto).
 - Detalle: [Vista Preset de MIDI 1 / 2](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#midi-preset), [Páginas de knobs del motor de MIDI 1 / 2](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#midi-knobs).
 
-## [Master FX desde RC2: gesto mecánico, Glitch, Digitise y guardado por sesión](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#c26-master-fx-beta)
+## [Master FX desde RC2: gesto mecánico, Glitch, Digitise y guardado por sesión](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-master-fx-beta)
 
 **Desde RC2.** El pad 6 de Master FX es el **Glitch** y el pad 31 un **gesto mecánico** (parada de cinta, scratch…); Digitise gana **K3 = envío momentáneo al delay** y **K4 = envolvente**; los knobs y los huecos de Master FX **se guardan con cada proyecto**.
 

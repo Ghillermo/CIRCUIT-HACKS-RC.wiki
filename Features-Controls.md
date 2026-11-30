@@ -2,15 +2,15 @@
 
 *[Versión en español](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls-ES) · [Home](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Home) · [Features](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features) · [Guide by views](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html)*
 
-One of the five pages of [Features](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features): each feature explained, with its pictures and the animations of its processes. Each title links to its illustrated entry in the feature list; the [guide by views](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html) explains everything view by view.
+One of the five pages of [Features](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features): each feature explained, with its pictures and the animations of its processes. Each title links to its section in the [guide by views](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html), the manual, where every feature is in the chapter of its view.
 
 **Contents**
 
 - **[Exposed controls](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls)** — [Drum knobs as printed on the panel](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls#drum-knobs-as-printed-on-the-panel) · [Reverb and delay parameters](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls#reverb-and-delay-parameters) · [Side-chain and master compressor on the knobs](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls#side-chain-and-master-compressor-on-the-knobs) · [Recording the internal MIDI routes](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls#recording-the-internal-midi-routes) · [MIDI for everything new](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls#midi-for-everything-new) · [Automation of the MIDI engine](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls#automation-of-the-midi-engine) · [Setup and device MIDI](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls#setup-and-device-midi) · [Patch flip on MIDI 1 / 2](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls#patch-flip-on-midi-1--2)
 
-## [Drum knobs as printed on the panel](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/en.html#b1-knobs-drums)
+## [Drum knobs as printed on the panel](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#f-knobs-drums)
 
-Every knob does what its label says, with a second layer on Shift: ring mod, envelopes, filters (DJ, BP, notch, comb (not in Beta 5.56), tilt), LFO, start point, bitcrush and distortion.
+Every knob does what its label says, with a second layer on Shift: ring mod, envelopes, filters (DJ, BP, notch, comb (gone from RC6 on), tilt), LFO, start point, bitcrush and distortion.
 
 **What it is for:** Each drum's eight knobs do what the panel prints under them (Oscillator, Osc mod, Amp envelope, Filter envelope, Filter frequency, Resonance, Modulation and FX), and holding **Shift** gives each one a second job. From a single sample you get many sounds: tune it, ring-modulate it, give it an attack or trim its start and end, filter it in several modes, move it with an LFO, crush it or distort it.
 
@@ -32,13 +32,13 @@ Every knob does what its label says, with a second layer on Shift: ring mod, env
 - With every new knob at its neutral point the sample sounds as on the original Circuit; the LED's brightness shows the value.
 - **Clear + knob to the left** erases that knob's automation in the playing pattern (the stock knobs: pitch, decay, distortion and EQ), as on the original.
 - Everything is saved with the project, and every new knob has its own NRPN (see «MIDI tables»).
-- *(Beta 5.56 only)* The comb mode is gone (Shift + K5 skips it), and each drum gains an extra automation lane and state locks: [Drum track view](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#drum-pista).
+- *(From RC6)* The comb mode is gone (Shift + K5 skips it), and each drum gains an extra automation lane and state locks: [Drum track view](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#drum-pista).
 
 <img src="img/feat-knobs-drums-1-en.svg" width="640" alt="Knobs of a drum.">
 
 *Knobs of a drum.*
 
-## [Reverb and delay parameters](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/en.html#b2-rev-delay)
+## [Reverb and delay parameters](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#f-rev-delay)
 
 FX view, **Shift + knob**: reverb (type, decay, damping) and delay (time, sync, feedback, width, ratio, slew); saved with the project.
 
@@ -58,7 +58,7 @@ FX view, **Shift + knob**: reverb (type, decay, damping) and delay (time, sync, 
 - If Setup routes the returns through strips 3 / 4, those strips' sends are capped at half.
 - [FX view](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#vista-fx)
 
-## [Side-chain and master compressor on the knobs](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/en.html#b3-sidechain-comp)
+## [Side-chain and master compressor on the knobs](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#f-sidechain-comp)
 
 **Since RC2.** In the Sidechain view (**Shift + FX**): **K1-K4** = attack, hold, decay and depth of the side-chain of the chosen track; **K7 / K8** = attack and release of the master compressor.
 
@@ -83,7 +83,7 @@ FX view, **Shift + knob**: reverb (type, decay, damping) and delay (time, sync, 
 
 *[Step by step: Duck a track with another track's pattern (since RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step#duck-a-track-with-another-tracks-pattern-since-rc2)*
 
-## [Recording the internal MIDI routes](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/en.html#b4-grabar-interno)
+## [Recording the internal MIDI routes](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#f-grabar-interno)
 
 **Since RC2.** In the Setup view, **Record** decides whether what a MIDI track sends to an internal synth over a shared channel is also recorded into that synth: **yellow = yes**, dark = no (the default).
 
@@ -102,7 +102,7 @@ FX view, **Shift + knob**: reverb (type, decay, damping) and delay (time, sync, 
 - With it on, the auditions of Synth 1 / 2's step-drummer are recorded too.
 - [Setup view](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#setup)
 
-## [MIDI for everything new](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/en.html#b5-midi-io)
+## [MIDI for everything new](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#f-midi-io)
 
 The new values go out and come in over MIDI: CC / NRPN of the MIDI track engine, NRPN of the drums (MSB 5-8) and of Master FX (MSB 9, channel 16).
 
@@ -123,7 +123,7 @@ The new values go out and come in over MIDI: CC / NRPN of the MIDI track engine,
 - Incoming CC / NRPN move the engine but are not recorded into the pattern nor sent on: only the device's knobs write automation.
 - No MIDI for the own synth's mod matrix, FM, voice mode and knob destinations: they live in the own patches. Full tables: [MIDI: own behaviours, new CCs and NRPNs](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#midi).
 
-## [Automation of the MIDI engine](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/en.html#b6-automatizacion)
+## [Automation of the MIDI engine](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#f-automatizacion)
 
 With Record + Play, the 8 values of page 4 of the MIDI engine are recorded into the macro lanes of the pattern.
 
@@ -131,20 +131,20 @@ With Record + Play, the 8 values of page 4 of the MIDI engine are recorded into 
 
 **How:**
 
-1. With the engine on, open the **sequenceable knobs**: **pad 4** of the MIDI 1 / 2 Preset view (*(Beta 5.56 only)* **pad 1**). By default: TUNE, Release, Env → level, Env → filter, Filter, Resonance, LFO speed, Effect.
+1. With the engine on, open the **sequenceable knobs**: **pad 4** of the MIDI 1 / 2 Preset view (*(From RC6)* **pad 1**). By default: TUNE, Release, Env → level, Env → filter, Filter, Resonance, LFO speed, Effect.
 2. Press **Record** and **Play** and turn them: the moves go into the pattern's lanes and play back from there.
 3. *(since RC4)* **Shift + knob** = that lane's destination: any of the engine's 33 parameters, in the mod matrix's order and colours (4 clicks each), while pads 9-24 show where it lives; **Clear held, then Shift + knob** = the factory one.
 4. *(since RC4)* **Snapshot:** in the track view (Note), **Record held + a step pad** writes into that step the parameters that are not at their initial value (one without a lane takes a lane whose parameter is at its initial value, cleared first); Record stays as it was.
 5. *(since RC4)* **Let go of the automation:** in the **Velocity** view, **Shift + a step pad** marks it (red): no lane plays there and what the automation moved goes back to the project's values; again = unmark.
-6. *(since RC4)* **Non-sequenceable knobs:** **Shift + pad 4** (pad 4 then lights pink; *(Beta 5.56 only)* Shift + pad 1) = 8 more knobs with an assignable destination (Shift + knob) that move their parameter without recording it (unless that parameter is also on a sequenceable knob).
-7. *(Beta 5.56 only)* In the Velocity view with Shift only the steps with automation are yellow: **Shift + a yellow step** = hear its values until you let go of Shift (the knobs it moves light yellow); **hold a yellow step + press another** = a straight sweep between them; **Clear + a step** = erase its knob automation and keep its notes.
+6. *(since RC4)* **Non-sequenceable knobs:** **Shift + pad 4** (pad 4 then lights pink; *(From RC6)* Shift + pad 1) = 8 more knobs with an assignable destination (Shift + knob) that move their parameter without recording it (unless that parameter is also on a sequenceable knob).
+7. *(From RC6)* In the Velocity view with Shift only the steps with automation are yellow: **Shift + a yellow step** = hear its values until you let go of Shift (the knobs it moves light yellow); **hold a yellow step + press another** = a straight sweep between them; **Clear + a step** = erase its knob automation and keep its notes.
 
 **Keep in mind:**
 
 - With the step-drummer on, its pitch row uses the TUNE lane (and its page 2 the Release lane): those two are neither played nor recorded as automation.
 - **Clear + knob to the left** erases that knob's automation in the playing pattern (both its lanes, with and without Shift).
 - The lanes and the marks live in the pattern; the destinations are saved with the own-synth patches and *(since RC4)* with the project.
-- *(Beta 5.56 only)* While recording, turning an engine knob that is not one of the 8 takes the first empty lane; the snapshot also works on Synth 1 / 2 (their macros) and the drums (pitch, decay, distortion, EQ). [Knob pages of the MIDI 1 / 2 engine](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#midi-knobs)
+- *(From RC6)* While recording, turning an engine knob that is not one of the 8 takes the first empty lane; the snapshot also works on Synth 1 / 2 (their macros) and the drums (pitch, decay, distortion, EQ). [Knob pages of the MIDI 1 / 2 engine](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#midi-knobs)
 
 <img src="img/anim-soltar-automatizacion-en.svg" width="640" alt="Step by step: Make a step let go of the automation (since RC4)">
 
@@ -154,7 +154,7 @@ With Record + Play, the 8 values of page 4 of the MIDI engine are recorded into 
 
 *[Step by step: Snapshot the sound into a step (since RC4)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step#snapshot-the-sound-into-a-step-since-rc4)*
 
-## [Setup and device MIDI](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/en.html#b7-setup)
+## [Setup and device MIDI](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#f-setup)
 
 Channel 16 Rx / Tx (pad 16), shared channels, **internal loopback** without a cable and **reverb / delay returns through strips 3 / 4** (pads 22 / 23, cream / peach like the reverb and delay of the FX view). **since RC2:** MIDI Thru with four modes (Duplicate in Advanced Setup): Thru, Out 2, **Merge** (DIN In + the device’s MIDI) and **Filter** (DIN In without the channels the device listens to). **since RC2:** own **Program Change** channels: pads 29 / 30 show and pick the listen / output channel (16 by default); what is received is forwarded on the output one. **since RC2:** **metronome with count-in**: Shift + Clear walks no metronome, metronome, count-in only and both; the count-in is one bar before recording. **since RC4:** **General MIDI mode of the drums**: in Setup, K4 turns it on; K5-K8 = the GM note of Drum 1-4 (35-81), sent on the drums' channel instead of 60 / 62 / 64 / 65.
 
@@ -175,7 +175,7 @@ Channel 16 Rx / Tx (pad 16), shared channels, **internal loopback** without a ca
 - **Merge** copies the DIN In and adds the device's MIDI; **Filter** passes the DIN In except the channels the device listens to; neither copies SysEx. In Merge, if the device follows the DIN In clock with Clock Tx on, the Thru jack carries two clocks: switch Clock Tx off.
 - **Program Changes:** one on the listen channel picks the project (with a listen channel other than 16, channel 16 no longer does); on the channel of Synth 1 / 2 or the drums it goes to that track; with PGM Tx it is forwarded on the output channel, where a project picked on the panel also sends its own.
 - **Count-in:** 4 clicks at the project's tempo (*(since RC4.07)* as a slave, the external clock's), with Record blinking red; Play cancels it; saved with the project. Click volume: Tempo/Swing + K5. *(since RC4)* With the Mixer's cue mode, the click is in the cue only.
-- Thru mode, Program Change channels, GM mode, USB merge, velocity curve and delayed save are saved in the device settings. *(Beta 5.56 only)* No velocity curve (Setup K1 / K2 = velocity → amplitude / filter), Setup **Preset** = knob hold, Advanced Setup **K3** = input gain. [Setup view](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#setup) · [Advanced Setup view](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#advanced-setup)
+- Thru mode, Program Change channels, GM mode, USB merge, velocity curve and delayed save are saved in the device settings. *(From RC6)* No velocity curve (Setup K1 / K2 = velocity → amplitude / filter), Setup **Preset** = knob hold, Advanced Setup **K3** = input gain. [Setup view](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#setup) · [Advanced Setup view](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#advanced-setup)
 
 <img src="img/feat-setup-1-en.svg" width="640" alt="Setup: pad 22 = reverb return through strip 3 (cream), pad 23 = delay return through strip 4 (peach).">
 
@@ -201,7 +201,7 @@ Channel 16 Rx / Tx (pad 16), shared channels, **internal loopback** without a ca
 
 *[Step by step: Save while playing without a stumble (since RC4.05)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step#save-while-playing-without-a-stumble-since-rc405)*
 
-## [Patch flip on MIDI 1 / 2](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/en.html#b8-patch-flip)
+## [Patch flip on MIDI 1 / 2](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#f-patch-flip)
 
 Pad 26 of the MIDI Preset view: every note is sent as a Program Change (exclusive with the track engine).
 
@@ -212,7 +212,7 @@ Pad 26 of the MIDI Preset view: every note is sent as a Program Change (exclusiv
 1. Open the **MIDI 1 / 2 Preset view**.
 2. Tap **pad 26** to switch patch flip on or off.
 3. Play or sequence notes on the track: each one sends its Program Change on the track's channel.
-4. *(Beta 5.56 only)* Pad 26 opens the **flip view** instead (pad 26 white while it is open): on row 3, **pad 17** = patch flip (PGM seq), **pad 18** = step flip (the jump sequencer), one or the other; tapping the one that is on turns it off; pad 26 again closes the view.
+4. *(From RC6)* Pad 26 opens the **flip view** instead (pad 26 white while it is open): on row 3, **pad 17** = patch flip (PGM seq), **pad 18** = step flip (the jump sequencer), one or the other; tapping the one that is on turns it off; pad 26 again closes the view.
 
 **Keep in mind:**
 

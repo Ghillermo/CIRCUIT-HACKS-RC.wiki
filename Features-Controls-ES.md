@@ -2,15 +2,15 @@
 
 *[English version](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls) · [Inicio](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Home#en-español) · [Funciones](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-ES) · [Guía por vistas](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html)*
 
-Una de las cinco páginas de [Funciones](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-ES): cada función explicada, con sus imágenes y las animaciones de sus procesos. Cada título enlaza con su entrada ilustrada de la lista de características; la [guía por vistas](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html) lo explica todo vista por vista.
+Una de las cinco páginas de [Funciones](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-ES): cada función explicada, con sus imágenes y las animaciones de sus procesos. Cada título enlaza con su apartado de la [guía por vistas](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html), el manual, donde cada función está en el capítulo de su vista.
 
 **Contenido**
 
 - **[Controles expuestos](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls-ES)** — [Knobs de los drums según el panel](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls-ES#knobs-de-los-drums-según-el-panel) · [Parámetros de reverb y delay](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls-ES#parámetros-de-reverb-y-delay) · [Sidechain y compresor master con los knobs](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls-ES#sidechain-y-compresor-master-con-los-knobs) · [Grabar los ruteos internos de MIDI](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls-ES#grabar-los-ruteos-internos-de-midi) · [MIDI para todo lo nuevo](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls-ES#midi-para-todo-lo-nuevo) · [Automatización del motor MIDI](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls-ES#automatización-del-motor-midi) · [Setup y MIDI del aparato](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls-ES#setup-y-midi-del-aparato) · [Patch flip en MIDI 1 / 2](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Controls-ES#patch-flip-en-midi-1--2)
 
-## [Knobs de los drums según el panel](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#b1-knobs-drums)
+## [Knobs de los drums según el panel](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-knobs-drums)
 
-Cada knob hace lo que dice su etiqueta, con una segunda capa en Shift: ring mod, envolventes, filtros (DJ, BP, notch, comb (no en la Beta 5.56), tilt), LFO, start point, bitcrush y distorsión.
+Cada knob hace lo que dice su etiqueta, con una segunda capa en Shift: ring mod, envolventes, filtros (DJ, BP, notch, comb (ya no desde RC6), tilt), LFO, start point, bitcrush y distorsión.
 
 **Para qué sirve:** Los ocho knobs de cada drum hacen lo que dice la serigrafía del panel (Oscillator, Osc mod, Amp envelope, Filter envelope, Filter frequency, Resonance, Modulation y FX), y con **Shift** cada uno tiene una segunda función. De un solo sample salen muchos sonidos: afinarlo, pasarlo por un ring mod, darle ataque o recortar su inicio y su final, filtrarlo en varios modos, moverlo con un LFO, triturarlo o distorsionarlo.
 
@@ -32,13 +32,13 @@ Cada knob hace lo que dice su etiqueta, con una segunda capa en Shift: ring mod,
 - Con todos los knobs nuevos en su punto neutro, el sample suena como en el Circuit original; el brillo del LED enseña el valor.
 - **Clear + knob a la izquierda** borra la automatización de ese knob en el patrón que suena (los knobs de stock: pitch, decay, distorsión y EQ), como en el original.
 - Todo se guarda con el proyecto, y cada knob nuevo tiene su NRPN (ver «Tablas MIDI»).
-- *(solo Beta 5.56)* El modo comb ya no está (Shift + K5 se lo salta), y cada drum gana un carril extra de automatización y bloqueos de estado: [Vista de pista de un drum](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#drum-pista).
+- *(desde RC6)* El modo comb ya no está (Shift + K5 se lo salta), y cada drum gana un carril extra de automatización y bloqueos de estado: [Vista de pista de un drum](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#drum-pista).
 
 <img src="img/feat-knobs-drums-1-es.svg" width="640" alt="Knobs de un drum.">
 
 *Knobs de un drum.*
 
-## [Parámetros de reverb y delay](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#b2-rev-delay)
+## [Parámetros de reverb y delay](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-rev-delay)
 
 Vista FX, **Shift + knob**: reverb (tipo, decay, damping) y delay (time, sync, feedback, width, ratio, slew); se guardan con el proyecto.
 
@@ -58,7 +58,7 @@ Vista FX, **Shift + knob**: reverb (tipo, decay, damping) y delay (time, sync, f
 - Si en Setup los retornos van por las tiras 3 / 4, los envíos de esas tiras tienen tope a la mitad.
 - [Vista FX](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#vista-fx)
 
-## [Sidechain y compresor master con los knobs](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#b3-sidechain-comp)
+## [Sidechain y compresor master con los knobs](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-sidechain-comp)
 
 **Desde RC2.** En la vista Sidechain (**Shift + FX**): **K1-K4** = ataque, hold, decay y profundidad del sidechain de la pista elegida; **K7 / K8** = ataque y release del compresor master.
 
@@ -83,7 +83,7 @@ Vista FX, **Shift + knob**: reverb (tipo, decay, damping) y delay (time, sync, f
 
 *[Paso a paso: Sidechain de una pista con el patrón de otra (desde RC2)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#sidechain-de-una-pista-con-el-patrón-de-otra-desde-rc2)*
 
-## [Grabar los ruteos internos de MIDI](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#b4-grabar-interno)
+## [Grabar los ruteos internos de MIDI](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-grabar-interno)
 
 **Desde RC2.** En la vista Setup, **Record** decide si lo que una pista MIDI manda a un sinte interno por el canal compartido se graba también en ese sinte: **amarillo = sí**, apagado = no (por defecto).
 
@@ -102,7 +102,7 @@ Vista FX, **Shift + knob**: reverb (tipo, decay, damping) y delay (time, sync, f
 - Activado, también se graban las escuchas del step-drummer de Synth 1 / 2.
 - [Vista Setup](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#setup)
 
-## [MIDI para todo lo nuevo](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#b5-midi-io)
+## [MIDI para todo lo nuevo](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-midi-io)
 
 Los valores nuevos salen y entran por MIDI: CC / NRPN del motor de las pistas MIDI, NRPN de los drums (MSB 5-8) y de Master FX (MSB 9, canal 16).
 
@@ -123,7 +123,7 @@ Los valores nuevos salen y entran por MIDI: CC / NRPN del motor de las pistas MI
 - Los CC / NRPN que entran mueven el motor pero no se graban en el patrón ni se reenvían: solo los knobs del aparato escriben automatización.
 - Sin MIDI: la matriz de modulación del sinte propio, el FM, el modo de voz y los destinos de los knobs; van en los patches propios. Tablas completas: [MIDI: comportamientos propios, CC y NRPN nuevos](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#midi).
 
-## [Automatización del motor MIDI](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#b6-automatizacion)
+## [Automatización del motor MIDI](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-automatizacion)
 
 Con Record + Play, los 8 valores de la página 4 del motor MIDI se graban en los carriles de macros del patrón.
 
@@ -131,20 +131,20 @@ Con Record + Play, los 8 valores de la página 4 del motor MIDI se graban en los
 
 **Cómo:**
 
-1. Con el motor encendido, abre los **knobs secuenciables**: **pad 4** de la vista Preset de MIDI 1 / 2 (*(solo Beta 5.56)* **pad 1**). De fábrica: TUNE, Release, Env → nivel, Env → filtro, Filtro, Resonancia, Velocidad del LFO, Efecto.
+1. Con el motor encendido, abre los **knobs secuenciables**: **pad 4** de la vista Preset de MIDI 1 / 2 (*(desde RC6)* **pad 1**). De fábrica: TUNE, Release, Env → nivel, Env → filtro, Filtro, Resonancia, Velocidad del LFO, Efecto.
 2. Pulsa **Record** y **Play** y gíralos: los movimientos quedan en los carriles del patrón y se reproducen desde ahí.
 3. *(desde RC4)* **Shift + knob** = el destino de ese carril: cualquiera de los 33 parámetros del motor, en el orden y los colores de la matriz de modulación (4 clics cada uno), mientras los pads 9-24 enseñan dónde vive; **Clear mantenido, luego Shift + knob** = el de fábrica.
 4. *(desde RC4)* **Foto:** en la vista de pista (Note), **Record mantenido + un pad de paso** escribe en ese paso los parámetros que no están en su valor inicial (uno sin carril toma un carril cuyo parámetro está en el inicial, borrado antes); Record queda como estaba.
 5. *(desde RC4)* **Soltar la automatización:** en la vista **Velocity**, **Shift + un pad de paso** lo marca (rojo): ahí no suena ningún carril y lo que movió la automatización vuelve a los valores del proyecto; otra vez = quitar la marca.
-6. *(desde RC4)* **Knobs no secuenciables:** **Shift + pad 4** (el pad 4 se ve entonces en rosa; *(solo Beta 5.56)* Shift + pad 1) = 8 knobs más con destino asignable (Shift + knob) que mueven su parámetro sin grabarlo (salvo que ese parámetro esté también en un knob secuenciable).
-7. *(solo Beta 5.56)* En la vista Velocity con Shift solo se ven en amarillo los pasos con automatización: **Shift + un paso amarillo** = oír sus valores hasta soltar Shift (los knobs que mueve, en amarillo); **mantener un paso amarillo + pulsar otro** = un sweep en línea recta entre los dos; **Clear + un paso** = borrar la automatización de sus knobs sin tocar sus notas.
+6. *(desde RC4)* **Knobs no secuenciables:** **Shift + pad 4** (el pad 4 se ve entonces en rosa; *(desde RC6)* Shift + pad 1) = 8 knobs más con destino asignable (Shift + knob) que mueven su parámetro sin grabarlo (salvo que ese parámetro esté también en un knob secuenciable).
+7. *(desde RC6)* En la vista Velocity con Shift solo se ven en amarillo los pasos con automatización: **Shift + un paso amarillo** = oír sus valores hasta soltar Shift (los knobs que mueve, en amarillo); **mantener un paso amarillo + pulsar otro** = un sweep en línea recta entre los dos; **Clear + un paso** = borrar la automatización de sus knobs sin tocar sus notas.
 
 **A tener en cuenta:**
 
 - Con el step-drummer activado, su fila de pitch usa el carril de TUNE (y su página 2 el de Release): esos dos ni se reproducen ni se graban como automatización.
 - **Clear + knob a la izquierda** borra la automatización de ese knob en el patrón que suena (sus dos carriles, con y sin Shift).
 - Los carriles y las marcas van en el patrón; los destinos se guardan con los patches del sinte propio y *(desde RC4)* con el proyecto.
-- *(solo Beta 5.56)* Grabando, girar un knob del motor que no está en los 8 toma el primer carril vacío; la foto vale también en Synth 1 / 2 (sus macros) y en los drums (pitch, decay, distorsión, EQ). [Páginas de knobs del motor de MIDI 1 / 2](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#midi-knobs)
+- *(desde RC6)* Grabando, girar un knob del motor que no está en los 8 toma el primer carril vacío; la foto vale también en Synth 1 / 2 (sus macros) y en los drums (pitch, decay, distorsión, EQ). [Páginas de knobs del motor de MIDI 1 / 2](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#midi-knobs)
 
 <img src="img/anim-soltar-automatizacion-es.svg" width="640" alt="Paso a paso: Hacer que un paso suelte la automatización (desde RC4)">
 
@@ -154,7 +154,7 @@ Con Record + Play, los 8 valores de la página 4 del motor MIDI se graban en los
 
 *[Paso a paso: Hacer una foto del sonido en un paso (desde RC4)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#hacer-una-foto-del-sonido-en-un-paso-desde-rc4)*
 
-## [Setup y MIDI del aparato](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#b7-setup)
+## [Setup y MIDI del aparato](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-setup)
 
 Canal 16 Rx / Tx (pad 16), canales compartidos, **loopback interno** sin cable y **retornos de reverb / delay por las tiras 3 / 4** (pads 22 / 23, en crema / melocotón como la reverb y el delay de la vista FX). **Desde RC2:** MIDI Thru con cuatro modos (Duplicate en Advanced Setup): Thru, Out 2, **Merge** (DIN In + el MIDI del aparato) y **Filter** (DIN In sin los canales en escucha). **Desde RC2:** canales de **Program Change** propios: pad 29 / 30 enseñan y eligen el canal de escucha / salida (16 por defecto); lo recibido se reenvía por el de salida. **Desde RC2:** **metrónomo con cuenta atrás**: Shift + Clear recorre sin metrónomo, metrónomo, solo cuenta atrás y las dos; la cuenta atrás es un compás antes de grabar. **Desde RC4:** **modo General MIDI de los drums**: en Setup, K4 lo enciende; K5-K8 = la nota GM de Drum 1-4 (35-81), que sale por el canal de drums en lugar de 60 / 62 / 64 / 65.
 
@@ -175,7 +175,7 @@ Canal 16 Rx / Tx (pad 16), canales compartidos, **loopback interno** sin cable y
 - **Merge** copia el DIN In y le suma el MIDI del aparato; **Filter** deja pasar el DIN In salvo los canales en los que escucha el aparato; ninguno copia SysEx. En Merge, si el aparato sigue el reloj del DIN In con Clock Tx encendido, el jack Thru lleva dos relojes: apaga Clock Tx.
 - **Program Change:** uno en el canal de escucha elige el proyecto (con un canal de escucha que no es el 16, el 16 ya no elige proyectos); en el canal de Synth 1 / 2 o de los drums va a esa pista; con PGM Tx se reenvía por el canal de salida, por el que también sale el de un proyecto elegido en el panel.
 - **Cuenta atrás:** 4 clics al tempo del proyecto (*(desde RC4.07)* como esclavo, al del reloj externo), con Record parpadeando en rojo; Play la cancela; se guarda con el proyecto. Volumen del clic: Tempo/Swing + K5. *(desde RC4)* Con el modo cue del Mixer, el clic suena solo en el cue.
-- El modo Thru, los canales de Program Change, el modo GM, la fusión USB, la curva de velocity y el guardado diferido se guardan en los ajustes del aparato. *(solo Beta 5.56)* Sin curva de velocity (K1 / K2 de Setup = velocity → amplitud / filtro), **Preset** de Setup = retener knob, **K3** de Advanced Setup = ganancia de las entradas. [Vista Setup](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#setup) · [Vista Advanced Setup](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#advanced-setup)
+- El modo Thru, los canales de Program Change, el modo GM, la fusión USB, la curva de velocity y el guardado diferido se guardan en los ajustes del aparato. *(desde RC6)* Sin curva de velocity (K1 / K2 de Setup = velocity → amplitud / filtro), **Preset** de Setup = retener knob, **K3** de Advanced Setup = ganancia de las entradas. [Vista Setup](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#setup) · [Vista Advanced Setup](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#advanced-setup)
 
 <img src="img/feat-setup-1-es.svg" width="640" alt="Setup: pad 22 = retorno de reverb por la tira 3 (crema), pad 23 = retorno de delay por la tira 4 (melocotón).">
 
@@ -201,7 +201,7 @@ Canal 16 Rx / Tx (pad 16), canales compartidos, **loopback interno** sin cable y
 
 *[Paso a paso: Guardar mientras suena sin tropiezos (desde RC4.05)](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES#guardar-mientras-suena-sin-tropiezos-desde-rc405)*
 
-## [Patch flip en MIDI 1 / 2](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html#b8-patch-flip)
+## [Patch flip en MIDI 1 / 2](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html#f-patch-flip)
 
 Pad 26 de la vista Preset de MIDI: cada nota se envía como Program Change (excluyente con el motor de la pista).
 
@@ -212,7 +212,7 @@ Pad 26 de la vista Preset de MIDI: cada nota se envía como Program Change (excl
 1. Abre la **vista Preset de MIDI 1 / 2**.
 2. Toca el **pad 26** para encender o apagar el patch flip.
 3. Toca o secuencia notas en la pista: cada una manda su Program Change por el canal de la pista.
-4. *(solo Beta 5.56)* El pad 26 abre en su lugar la **vista de flip** (pad 26 blanco mientras está abierta): en la fila 3, **pad 17** = patch flip (PGM seq), **pad 18** = step flip (el secuenciador de saltos), uno u otro; tocar el encendido lo apaga; el pad 26 otra vez cierra la vista.
+4. *(desde RC6)* El pad 26 abre en su lugar la **vista de flip** (pad 26 blanco mientras está abierta): en la fila 3, **pad 17** = patch flip (PGM seq), **pad 18** = step flip (el secuenciador de saltos), uno u otro; tocar el encendido lo apaga; el pad 26 otra vez cierra la vista.
 
 **A tener en cuenta:**
 

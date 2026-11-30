@@ -2,7 +2,7 @@
 
 *[Versión en español](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Roadmap-ES) · [Home](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Home) · [FAQ](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/FAQ) · [Changelog](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/blob/main/docs/CHANGELOG.md#changelog) · [Discussions](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/discussions)*
 
-Updated 2026-11-13. Current versions: **RC4.11 / RC4.11S** (fixes) and **Beta 5.56** (new features; the betas that extend RC4 are numbered 5.x).
+Updated 2026-11-17. Current versions: **RC4.11 / RC4.11S** (fixes) and **Beta 5.56** (new features; the betas that extend RC4 are numbered 5.x).
 
 The mod has grown fast. The next stage is about **quality rather than quantity**: making what exists sound better, easier to use, solid and well documented. Bigger new features wait until then.
 
@@ -33,19 +33,23 @@ The mod has grown fast. The next stage is about **quality rather than quantity**
 - **One set of rules everywhere:** with Shift, what is available lights yellow and the chosen option shows in another colour; Clear + knob = default (lavender) or delete automation (red); Duplicate + A + B = swap or copy; every mode of its own has a visible indicator. Check every view against these rules.
 - **Tidy the busy views,** first the MIDI 1 / 2 Preset view, where most of pads 25-32 are separate switches (see the ideas below).
 - **Show hidden values,** such as a knob's exact number, the selected mode and whether there are unsaved changes (see the ideas below).
+- **Sample colours:** samples shown in their own colours, as the Synth 1 / 2 patches are by category.
+- **Alternatives to solo:** other ways to solo tracks in the Mixer besides pad 16's solo and solo flip.
 
 ### 3. Fix and maintain
 - **Device testing** of everything marked "not tested" in the changelog, then move the tested features from the Beta to the next RC.
+- **Sample capture and playback fix:** the Master FX sample capture (pad 32) and its playback (pad 7).
+- **Pages exit fix:** leaving a page or view goes back where it should.
 - **Every fix goes to both the RC and the Beta,** and every RC keeps its safer "S" twin.
 - **Stability first:** no new feature may make the timing unsteady or the audio click.
 - **Issues and FAQ:** answer reports, and add recurring questions to the [FAQ](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/FAQ).
 
 ### 4. A proper manual
-- **One manual** in Spanish and English: getting started (installing, the first steps), then view by view, then data and saving, MIDI and troubleshooting. Today it is spread over the [guide by views](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html), the [feature list](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/en.html), the [guide in plain words](https://ghillermo.github.io/CIRCUIT-HACKS-RC/plain.html) and the [MIDI reference](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/midi-en.html).
-- **A drawing for every view:** what every pad, knob and colour does. Done in this wiki: the maps of the [Views](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Views) page, and the animations of [Step by step](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step); next, the same drawings in the manual.
+- **One manual** in Spanish and English: getting started (installing, the first steps), then view by view, then data and saving, MIDI and troubleshooting. Today it is spread over the [guide by views](https://ghillermo.github.io/CIRCUIT-HACKS-RC/guide.html), the [feature list](https://ghillermo.github.io/CIRCUIT-HACKS-RC/en.html), the [guide in plain words](https://ghillermo.github.io/CIRCUIT-HACKS-RC/plain.html) and the [MIDI reference](https://ghillermo.github.io/CIRCUIT-HACKS-RC/midi-en.html).
+- **A drawing for every view:** what every pad, knob and colour does.
 - **Simpler version marks** (only "since RC…" and "Beta only").
 - **A printable PDF,** made from the same source as the web pages.
-- **This wiki:** the sections ([Views](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Views), [Data](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Data), [Features](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features), [Step by step](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step), [DSP](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/DSP), [Usability](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Usability), [MIDI](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/MIDI), [Patch colours](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Patch-Colours)), the FAQ and troubleshooting, kept in step with the manual.
+- **This wiki:** the sections ([Views](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Views), [Data](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Data), [Features](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features), [DSP](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/DSP), [Usability](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Usability), [MIDI](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/MIDI)), the FAQ and troubleshooting, kept in step with the manual.
 - **Demo patches:** a set of ready-made patches that show what the mod can do.
 
 ## Ideas open for discussion
@@ -53,6 +57,8 @@ The mod has grown fast. The next stage is about **quality rather than quantity**
 None of these is decided: comments are welcome in [Discussions](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/discussions).
 
 ### Control and usability
+- **A second page for the global macro view** (Mixer + Patterns): Octave ▲ / ▼ switches pages; on it, each knob controls a parameter of the track with its own number (K1 = Synth 1 … K8 = Drum 4). The parameters, in order: the track's K5 (cutoff), pan, K3 (envelope) and K8 (FX).
+- **One solo mode on the Mixer's pad 16:** a tap arms it until you tap one or more tracks, which become the solo group; holding it and tapping several tracks also starts or redoes the group. **Flip mode becomes a toggle on pad 15.**
 - **Pattern transpose over MIDI:** notes coming in on a synth track's channel transpose its playing pattern (keyboard-driven transpose, like an arpeggiator's key input), instead of playing the synth.
 - **Value readout:** while a knob turns, its exact value as a number on the pads (the mod already shows numbers this way in a few places), as an option.
 - **Undo the last destructive edit** (quantize, Nudge, Clear of a pattern, the snapshot of Record + step): one level.

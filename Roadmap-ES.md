@@ -2,7 +2,7 @@
 
 *[English version](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Roadmap) · [Inicio](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Home#en-español) · [Preguntas frecuentes](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/FAQ-ES) · [Cambios](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/blob/main/docs/CHANGELOG.md) · [Discussions](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/discussions)*
 
-Actualizada el 2026-11-13. Versiones actuales: **RC4.11 / RC4.11S** (arreglos) y la **Beta 5.56** (funciones nuevas; las betas que amplían RC4 se numeran 5.x).
+Actualizada el 2026-11-17. Versiones actuales: **RC4.11 / RC4.11S** (arreglos) y la **Beta 5.56** (funciones nuevas; las betas que amplían RC4 se numeran 5.x).
 
 El mod ha crecido deprisa. La etapa siguiente va de **calidad más que de cantidad**: que lo que ya existe suene mejor, sea más fácil de usar, sea sólido y esté bien documentado. Las funciones nuevas grandes esperan hasta entonces.
 
@@ -33,19 +33,23 @@ El mod ha crecido deprisa. La etapa siguiente va de **calidad más que de cantid
 - **Las mismas reglas en todas partes:** con Shift, lo disponible en amarillo y la opción elegida en otro color; Clear + knob = valor por defecto (lavanda) o borrar la automatización (rojo); Duplicate + A + B = intercambiar o copiar; todo modo propio con un indicador visible. Revisar cada vista con estas reglas.
 - **Ordenar las vistas más cargadas,** primero la vista Preset de MIDI 1 / 2, donde la mayoría de los pads 25-32 son interruptores sueltos (ver las ideas de abajo).
 - **Enseñar los valores ocultos,** como el número exacto de un knob, el modo elegido o si hay cambios sin guardar (ver las ideas de abajo).
+- **Colores de los samples:** los samples en sus propios colores, como los patches de Synth 1 / 2 por categoría.
+- **Alternativas al solo:** otras formas de dejar pistas solas en el Mixer, además del solo y el solo flip del pad 16.
 
 ### 3. Arreglar y mantener
 - **Pruebas en el aparato** de todo lo marcado «sin probar» en los cambios, y pasar lo probado de la beta a la siguiente RC.
+- **Arreglo de la captura y la reproducción del sample:** la captura de sample de Master FX (pad 32) y su reproducción (pad 7).
+- **Arreglo de la salida de las páginas:** al salir de una página o vista se vuelve a donde corresponde.
 - **Todo arreglo va a la RC y a la beta,** y cada RC mantiene su gemela más segura «S».
 - **La estabilidad primero:** ninguna función nueva puede volver inestable el tempo ni dar chasquidos.
 - **Issues y preguntas frecuentes:** responder a los informes y añadir a las [preguntas frecuentes](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/FAQ-ES) lo que se repita.
 
 ### 4. Un manual de verdad
-- **Un solo manual** en español e inglés: primeros pasos (instalar, empezar), después vista por vista, después datos y guardado, MIDI y problemas frecuentes. Hoy está repartido entre la [guía por vistas](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guia.html), la [lista de características](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/index.html), la [guía en palabras sencillas](https://ghillermo.github.io/CIRCUIT-HACKS-RC/sencilla.html) y la [referencia MIDI](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/midi.html).
-- **Un dibujo de cada vista:** qué hace cada pad, knob y color. Hecho en esta wiki: los mapas de la página [Vistas](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Views-ES) y las animaciones de [Paso a paso](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES); después, los mismos dibujos en el manual.
+- **Un solo manual** en español e inglés: primeros pasos (instalar, empezar), después vista por vista, después datos y guardado, MIDI y problemas frecuentes. Hoy está repartido entre la [guía por vistas](https://ghillermo.github.io/CIRCUIT-HACKS-RC/guia.html), la [lista de características](https://ghillermo.github.io/CIRCUIT-HACKS-RC/index.html), la [guía en palabras sencillas](https://ghillermo.github.io/CIRCUIT-HACKS-RC/sencilla.html) y la [referencia MIDI](https://ghillermo.github.io/CIRCUIT-HACKS-RC/midi.html).
+- **Un dibujo de cada vista:** qué hace cada pad, knob y color.
 - **Marcas de versión más sencillas** (solo «desde RC…» y «solo beta»).
 - **Un PDF para imprimir,** hecho de la misma fuente que las páginas web.
-- **Esta wiki:** las secciones ([Vistas](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Views-ES), [Datos](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Data-ES), [Funciones](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-ES), [Paso a paso](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step-ES), [DSP](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/DSP-ES), [Usabilidad](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Usability-ES), [MIDI](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/MIDI-ES), [Colores de los patches](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Patch-Colours-ES)), las preguntas frecuentes y los problemas frecuentes, al día con el manual.
+- **Esta wiki:** las secciones ([Vistas](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Views-ES), [Datos](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Data-ES), [Funciones](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-ES), [DSP](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/DSP-ES), [Usabilidad](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Usability-ES), [MIDI](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/MIDI-ES)), las preguntas frecuentes y los problemas frecuentes, al día con el manual.
 - **Patches de demostración:** un juego de patches listos para usar que enseñen lo que hace el mod.
 
 ## Ideas abiertas
@@ -53,6 +57,8 @@ El mod ha crecido deprisa. La etapa siguiente va de **calidad más que de cantid
 Nada de esto está decidido: los comentarios son bienvenidos en [Discussions](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/discussions).
 
 ### Control y usabilidad
+- **Segunda página de la vista de macros global** (Mixer + Patterns): Octave ▲ / ▼ cambia de página; en esta, cada knob controla un parámetro de la pista de su mismo número (K1 = Synth 1 … K8 = Drum 4). Los parámetros, por orden: K5 de la pista (cutoff), panorama, K3 (envolvente) y K8 (efecto).
+- **Un solo modo de solo en el pad 16 del Mixer:** un toque lo deja preparado hasta que tocas una o varias pistas, que quedan como grupo de solo; mantenerlo y tocar varias pistas también empieza o rehace el grupo. **El modo flip pasa a ser un interruptor en el pad 15.**
 - **Transponer el patrón por MIDI:** las notas que llegan por el canal de una pista de sinte transponen el patrón que suena (transposición desde un teclado, como la entrada de un arpegiador), en vez de tocar el sinte.
 - **Lectura del valor:** mientras gira un knob, su valor exacto como número en los pads (el mod ya enseña números así en algunos sitios), como opción.
 - **Deshacer la última edición destructiva** (cuantizar, Nudge, Clear de un patrón, la foto de Record + paso): un nivel.

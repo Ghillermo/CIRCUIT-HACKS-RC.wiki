@@ -2,13 +2,13 @@
 
 *[Versión en español](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Misc-ES) · [Home](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Home) · [Features](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features) · [Guide by views](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html)*
 
-One of the five pages of [Features](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features): each feature explained, with its pictures and the animations of its processes. Each title links to its illustrated entry in the feature list; the [guide by views](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html) explains everything view by view.
+One of the five pages of [Features](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features): each feature explained, with its pictures and the animations of its processes. Each title links to its section in the [guide by views](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html), the manual, where every feature is in the chapter of its view.
 
 **Contents**
 
 - **[Miscellaneous](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Misc)** — [What is saved and where](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Misc#what-is-saved-and-where) · [The internal memory pack: read only](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Misc#the-internal-memory-pack-read-only) · [Installing and going back](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Misc#installing-and-going-back) · [MIDI tables](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Features-Misc#midi-tables)
 
-## [What is saved and where](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/en.html#e1-guardado)
+## [What is saved and where](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#f-guardado)
 
 Pattern, project, pack and device settings: what goes where, how to make sure it is saved and what is lost at power-off, in the «Data» chapter of the guide by views.
 
@@ -30,7 +30,7 @@ Pattern, project, pack and device settings: what goes where, how to make sure it
 - **Lost at power-off:** latched effects and the song pointer, Setup's Record, latched notes and chords, the chord screen, the split keyboard and open views, the master filter and its off switch, an unused capture.
 - Without a card (the internal pack) and in the «S» builds the mod writes nothing of its own: patches, samples and copies are not saved (Save turns red); projects are. [What comes back after a restart and where it is saved](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#guardado)
 
-## [The internal memory pack: read only](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/en.html#e2-pack-interno)
+## [The internal memory pack: read only](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#f-pack-interno)
 
 Nothing of the mod writes or deletes in the pack of the Circuit’s internal memory (the first one of the Packs view). You can read it and copy from it to a pack of the card, not the other way round.
 
@@ -53,7 +53,7 @@ Nothing of the mod writes or deletes in the pack of the Circuit’s internal mem
 
 *[Step by step: Delete a pack](https://github.com/Ghillermo/CIRCUIT-HACKS-RC/wiki/Step-by-step#delete-a-pack)*
 
-## [Installing and going back](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/en.html#e3-instalar)
+## [Installing and going back](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#f-instalar)
 
 `rc_uploader.html` patches Novation's official firmware in the browser and sends it over Web MIDI; it only accepts the official firmware 1.2.1. Recovery: Scales + Preset + Note at power-on.
 
@@ -71,11 +71,11 @@ Nothing of the mod writes or deletes in the pack of the Circuit’s internal mem
 **Keep in mind:**
 
 - The **«S»** build is the RC with everything the mod would write or delete on the card or in the internal memory refused (Save turns red): saving the capture with the project, swaps and copies between packs, own-synth patches, saving the synth patch, copying projects and deleting packs. The original's saves work.
-- The **RC** has everything marked «since RCx» in the docs; the **beta** adds what is marked «Beta 5.56 only».
+- The **RC** has everything marked «since RCx» in the docs; the **beta** adds what is marked «from RC6».
 - Installing restarts the device: what was not saved is lost; projects, packs and settings stay. Projects and packs saved with the mod also open on the official firmware, which ignores the mod's data.
 - The **card and device app** organises the card and the device from a computer: open it [online](https://ghillermo.github.io/CIRCUIT-HACKS-RC/app.html) in Chrome or Edge, or download [`hr_app.zip`](https://ghillermo.github.io/CIRCUIT-HACKS-RC/hr_app.zip) (it also moves samples, patterns and FM patches to a Circuit Rhythm). [Card and device app](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#app-sd) · [Installing and going back](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#instalar)
 
-## [MIDI tables](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/en.html#e5-tablas-midi)
+## [MIDI tables](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#f-tablas-midi)
 
 MIDI engine: CC 74/71/79/73/75/70/72/91/59/26/27/20/21/37/39/30/31/52/54 + NRPN 0:76 and 4:x; drums NRPN 5-8:1-14; Master FX NRPN 9:0-19 (channel 16).
 
@@ -93,5 +93,5 @@ MIDI engine: CC 74/71/79/73/75/70/72/91/59/26/27/20/21/37/39/30/31/52/54 + NRPN 
 
 - Values 0-127; bipolar parameters have 64 at the centre. Filter mode: 0 stock EQ tilt, 1 band pass, 2 notch, 3 comb, 4 DJ; distortion type: 0 stock, 1 soft, 2 hard, 3 fold; bitcrush 0-15; start and cut 0-120.
 - In the granular engine, page 2's numbers mean other things (TUNE = pitch, FINE = size, WAVE = position…). The drums' stock knobs and the device's own parameters keep the numbers of Novation's Programmer's Reference Guide.
-- *(Beta 5.56 only)* The page and knob of several engine numbers change, and TUNE 2 (CC 37) becomes OSC 2's ratio, ¼ … 31.
+- *(From RC6)* The page and knob of several engine numbers change, and TUNE 2 (CC 37) becomes OSC 2's ratio, ¼ … 31.
 - The full table, with the page and knob of every number: [MIDI: own behaviours, new CCs and NRPNs](https://ghillermo.github.io/CIRCUIT-HACKS-RC/beta/guide.html#midi).
