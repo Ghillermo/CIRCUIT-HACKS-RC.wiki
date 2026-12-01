@@ -2,7 +2,7 @@
 
 Firmware patches for the **Novation Circuit Tracks** (official firmware 1.2.1, build 4486): a synth engine on the MIDI tracks, new drum controls, Master FX, an arpeggiator, custom scales and chords, pattern chains, polyphony and more. **For Circuit Tracks only**: for the Circuit Rhythm, see [Circuit Remix](https://github.com/Ghillermo/CIRCUIT-REMIX).
 
-Current versions (2026-12-01): **RC6.01** and the safer **RC6.01S** (everything from the Beta 5.x and Alpha 7.x builds). If a high pitch gets stuck on every voice of MIDI 1 / 2, hold **Save for 2 s** and send the black box record (app → Hacks → Black box…).
+Current versions (2026-12-01): **RC6.01** and the safer **RC6.01S** (everything from the Beta 5.x and Alpha 7.x builds). If a high pitch gets stuck on every voice of MIDI 1 / 2, hold **Save for 2 s** and send the black box record (app → Hacks → Black box…). **Beta 7.60** (new): **128 samples per pack** (before 64) within the same 18 MB; Macros 2 lanes become one value a step.
 
 ## Index
 
